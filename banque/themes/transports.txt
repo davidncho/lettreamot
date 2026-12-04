@@ -1,0 +1,161 @@
+aéroport:Lieu où décollent et atterrissent les avions
+ambulance:Véhicule qui transporte les malades
+autobus:Grand véhicule de transport en commun
+autocar:Car pour les longs trajets
+autoroute:Grande route à plusieurs voies
+avion:Appareil qui vole
+bateau:Engin qui flotte et navigue
+bicyclette:Vélo
+billet:Titre de transport
+camion:Gros véhicule de marchandises
+camionnette:Petit camion
+caravane:Remorque habitable
+carrosse:Voiture tirée par des chevaux
+ceinture:Sangle de sécurité
+chaloupe:Petite embarcation de secours
+chariot:Petit véhicule à roues poussé à la main
+chauffeur:Conducteur
+croisière:Voyage en bateau
+décollage:Moment où l'avion quitte le sol
+dirigeable:Ballon allongé motorisé
+embouteillage:Bouchon de voitures
+escale:Arrêt au cours d'un voyage
+essence:Carburant des voitures
+ferry:Bateau qui transporte des véhicules
+frein:Dispositif qui ralentit
+fusée:Engin spatial
+gare:Lieu d'arrêt des trains
+gondole:Bateau de Venise
+guidon:Barre qui dirige le vélo
+hélicoptère:Appareil volant à hélice horizontale
+hélice:Pièce tournante qui propulse
+hydravion:Avion qui se pose sur l'eau
+kayak:Embarcation légère
+locomotive:Machine qui tire le train
+métro:Train souterrain urbain
+montgolfière:Ballon à air chaud
+moto:Deux-roues à moteur
+navire:Grand bateau
+paquebot:Grand navire de passagers
+parking:Lieu pour garer les véhicules
+passager:Personne transportée
+péage:Endroit où l'on paie l'autoroute
+pédale:Levier actionné avec le pied
+péniche:Bateau à fond plat des canaux
+phare:Lumière avant d'un véhicule ou tour lumineuse
+pirogue:Embarcation étroite et légère
+pneu:Bandage en caoutchouc de la roue
+quai:Plate-forme le long des voies ou de l'eau
+radeau:Embarcation faite de pièces assemblées
+rails:Barres de fer sur lesquelles roule le train
+remorque:Véhicule sans moteur tracté
+roue:Pièce circulaire qui tourne
+scooter:Petite moto à plancher plat
+sous-marin:Bateau qui navigue sous l'eau
+station:Lieu d'arrêt
+taxi:Voiture avec chauffeur payante
+téléphérique:Cabine suspendue à un câble
+tracteur:Véhicule agricole
+train:Convoi de wagons sur rails
+tramway:Train urbain sur rails
+traversée:Voyage d'une rive à l'autre
+trottoir:Partie de la rue pour les piétons
+tunnel:Passage souterrain
+valise:Bagage
+véhicule:Moyen de transport
+vélo:Deux-roues à pédales
+voilier:Bateau à voiles
+voiture:Véhicule à quatre roues
+wagon:Voiture de train
+yacht:Bateau de plaisance
+atterrissage:Moment où l'avion touche le sol
+aiguillage:Dispositif qui change le train de voie
+autostop:Fait de demander à être transporté gratuitement
+bagage:Sac ou valise de voyage
+barque:Petit bateau à rames
+bus:Autobus
+cabine:Petit local d'un véhicule
+canot:Petit bateau
+capot:Couvercle du moteur
+carburant:Produit qui fait tourner le moteur
+carrefour:Croisement de routes
+catamaran:Bateau à deux coques
+chantier:Lieu de travaux
+cockpit:Poste de pilotage
+conducteur:Personne qui conduit
+correspondance:Changement de ligne
+coffre:Espace de rangement d'une voiture
+destination:Lieu où l'on va
+diesel:Moteur ou carburant gazole
+draisienne:Petit vélo sans pédales
+embarcation:Petit bateau
+équipage:Personnel d'un navire ou d'un avion
+feu:Signal lumineux de circulation
+fourgon:Véhicule utilitaire fermé
+gazole:Carburant diesel
+hangar:Abri pour avions
+horaire:Tableau des heures de passage
+itinéraire:Chemin à suivre
+jante:Cercle métallique de la roue
+klaxon:Avertisseur sonore
+limousine:Longue voiture de luxe
+moteur:Machine qui fait avancer
+navette:Véhicule qui fait l'aller-retour
+paquebot:Grand navire de croisière
+parachute:Toile pour ralentir la chute
+pare-brise:Vitre avant d'un véhicule
+permis:Autorisation de conduire
+piéton:Personne qui marche
+pilote:Conducteur d'avion
+piste:Voie d'atterrissage
+planeur:Avion sans moteur
+pompe:Appareil qui distribue le carburant
+port:Abri pour les bateaux
+portière:Porte d'un véhicule
+quadricycle:Véhicule à quatre roues léger
+réservoir:Récipient du carburant
+rétroviseur:Miroir pour voir derrière
+rond-point:Carrefour circulaire
+route:Voie de circulation
+signalisation:Ensemble des panneaux et feux
+siège:Place assise
+skate:Planche à roulettes
+soute:Compartiment à bagages
+stationnement:Fait de garer un véhicule
+terminus:Dernier arrêt
+ticket:Petit billet
+traîneau:Véhicule à patins sur la neige
+trajet:Chemin d'un point à un autre
+trottinette:Planche à roues avec guidon
+turbine:Moteur à roue à aubes
+vitesse:Rapidité de déplacement
+voyage:Déplacement vers un lieu lointain
+voyageur:Personne qui voyage
+autoroute:Route rapide
+boulevard:Large avenue
+avenue:Grande rue bordée d'arbres
+ruelle:Petite rue étroite
+impasse:Rue sans issue
+passerelle:Pont étroit pour piétons
+viaduc:Long pont qui franchit une vallée
+écluse:Ouvrage qui permet aux bateaux de changer de niveau
+canal:Voie d'eau artificielle
+amarre:Câble qui retient un bateau
+ancre:Pièce qui immobilise un bateau
+gouvernail:Pièce qui dirige le bateau
+proue:Avant d'un bateau
+poupe:Arrière d'un bateau
+cale:Partie basse d'un navire
+mât:Poteau qui porte les voiles
+voile:Toile qui fait avancer le bateau
+bouée:Objet flottant de signalisation ou de sauvetage
+rame:Longue pagaie
+remorqueur:Bateau qui tire les navires
+cargo:Navire de marchandises
+pétrolier:Navire qui transporte du pétrole
+porte-avions:Navire qui transporte des avions
+jet:Avion à réaction
+réacteur:Moteur à réaction
+aile:Partie portante de l'avion
+fuselage:Corps de l'avion
+hublot:Petite fenêtre ronde

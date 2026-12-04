@@ -1,0 +1,160 @@
+accordéon:Instrument à soufflet et à touches
+aquarelle:Peinture à l'eau
+architecture:Art de concevoir les bâtiments
+artiste:Personne qui crée des œuvres
+atelier:Lieu de travail d'un artiste
+ballet:Spectacle de danse
+batterie:Ensemble d'instruments à percussion
+calligraphie:Art de la belle écriture
+caricature:Dessin qui exagère les traits
+chanson:Texte mis en musique
+chef-d'œuvre:Œuvre remarquable
+chorale:Groupe de chanteurs
+cinéma:Art des films
+cirque:Spectacle d'acrobates et de clowns
+clarinette:Instrument à vent en bois
+comédie:Pièce de théâtre amusante
+concert:Spectacle de musique
+contrebasse:Très grand instrument à cordes
+costume:Vêtement de scène
+croquis:Dessin rapide
+décor:Ensemble d'éléments qui figurent un lieu sur scène
+dessin:Représentation tracée au crayon
+djembé:Tambour africain
+exposition:Présentation d'œuvres au public
+fanfare:Orchestre de cuivres
+festival:Série de spectacles
+flûte:Instrument à vent
+fresque:Peinture murale
+galerie:Lieu où l'on expose des œuvres
+gravure:Image obtenue à partir d'une plaque gravée
+guitare:Instrument à cordes pincées
+harmonica:Petit instrument à souffle
+harpe:Grand instrument à cordes pincées
+illustration:Image qui accompagne un texte
+improvisation:Création sur le moment
+mélodie:Suite de notes agréable
+musée:Lieu où l'on conserve des œuvres
+musique:Art des sons
+mosaïque:Image faite de petits morceaux assemblés
+opéra:Spectacle de théâtre chanté
+orchestre:Groupe de musiciens
+partition:Musique écrite
+peinture:Art de peindre
+photographie:Art de prendre des images
+piano:Instrument à clavier
+pinceau:Outil du peintre
+pièce:Œuvre de théâtre
+poème:Texte en vers
+poésie:Art du langage rythmé
+portrait:Représentation d'une personne
+refrain:Partie répétée d'une chanson
+roman:Long récit de fiction
+rythme:Organisation des sons dans le temps
+saxophone:Instrument à vent en cuivre
+scène:Plateau où jouent les artistes
+sculpture:Art de façonner des formes en volume
+spectacle:Représentation devant un public
+statue:Sculpture d'un personnage
+symphonie:Grande œuvre pour orchestre
+tableau:Peinture sur toile
+tambour:Instrument à percussion
+théâtre:Art de jouer des pièces
+toile:Tissu sur lequel on peint
+trompette:Instrument à vent en cuivre
+tragédie:Pièce de théâtre au dénouement funeste
+trombone:Instrument à coulisse
+tuba:Gros instrument à vent grave
+violon:Instrument à cordes et à archet
+violoncelle:Grand violon joué assis
+xylophone:Instrument à lames frappées
+balafon:Xylophone africain
+kora:Harpe-luth d'Afrique de l'Ouest
+accord:Plusieurs notes jouées ensemble
+archet:Baguette pour jouer du violon
+audition:Essai d'un artiste devant un jury
+autoportrait:Portrait de l'artiste par lui-même
+bande-dessinée:Histoire racontée en images
+bédé:Bande dessinée, familièrement
+cantatrice:Chanteuse d'opéra
+chef:Personne qui dirige l'orchestre
+chœur:Ensemble de chanteurs
+collage:Œuvre faite de morceaux collés
+couplet:Partie d'une chanson entre les refrains
+danse:Art du mouvement en musique
+documentaire:Film qui montre la réalité
+estampe:Image imprimée par gravure
+esquisse:Premier tracé d'une œuvre
+figurant:Acteur sans rôle parlé
+film:Œuvre de cinéma
+graffiti:Inscription peinte sur un mur
+harmonie:Accord des sons
+hautbois:Instrument à vent à anche double
+lithographie:Image imprimée sur pierre
+luth:Ancien instrument à cordes pincées
+mandoline:Petit instrument à cordes pincées
+marimba:Grand xylophone à résonateurs
+métronome:Appareil qui bat la mesure
+miniature:Petite peinture très détaillée
+monologue:Scène où un personnage parle seul
+nocturne:Morceau de musique rêveur
+note:Son musical
+orgue:Grand instrument à tuyaux
+pastel:Bâtonnet de couleur en poudre
+paysage:Tableau représentant la nature
+percussion:Instrument que l'on frappe
+playback:Chant mimé sur un enregistrement
+pochoir:Plaque découpée pour peindre un motif
+polar:Roman policier
+répétition:Séance d'entraînement avant un spectacle
+rideau:Tissu qui ferme la scène
+sculpteur:Artiste qui sculpte
+solfège:Apprentissage de la lecture musicale
+soliste:Musicien qui joue seul
+sonate:Œuvre pour un ou deux instruments
+studio:Lieu d'enregistrement
+synthétiseur:Instrument électronique à clavier
+tambourin:Petit tambour plat
+ténor:Voix d'homme aiguë
+triangle:Instrument en métal frappé
+ukulélé:Petite guitare à quatre cordes
+vernissage:Inauguration d'une exposition
+violoniste:Personne qui joue du violon
+virtuose:Musicien très habile
+vitrail:Vitre colorée assemblée au plomb
+cymbale:Disque de cuivre que l'on frappe
+banjo:Instrument à cordes au son métallique
+cornemuse:Instrument à vent avec une poche d'air
+castagnettes:Instrument de bois que l'on claque
+maracas:Instrument rempli de graines que l'on secoue
+conte:Court récit imaginaire
+fable:Petit récit qui donne une leçon
+légende:Récit merveilleux transmis par la tradition
+nouvelle:Court récit
+mythe:Récit fondateur
+bibliothèque:Lieu où l'on conserve des livres
+auteur:Personne qui écrit une œuvre
+personnage:Être imaginaire d'une histoire
+intrigue:Enchaînement des événements d'un récit
+dénouement:Fin d'une intrigue
+chapitre:Partie d'un livre
+strophe:Groupe de vers
+rime:Retour d'un même son en fin de vers
+alexandrin:Vers de douze syllabes
+sonnet:Poème de quatorze vers
+haïku:Court poème japonais
+acrobate:Artiste qui fait des acrobaties
+trapéziste:Acrobate du trapèze
+funambule:Artiste qui marche sur un fil
+ventriloque:Artiste qui parle sans bouger les lèvres
+mime:Artiste qui joue sans parler
+pantomime:Spectacle de gestes sans paroles
+comédien:Personne qui joue la comédie
+metteur:Celui qui met en scène, avec en scène
+coulisses:Partie cachée derrière la scène
+projecteur:Lampe qui éclaire la scène
+applaudissement:Battement des mains pour féliciter
+ovation:Acclamation enthousiaste
+entracte:Pause au milieu d'un spectacle
+affiche:Grande annonce imprimée
+billet:Ticket d'entrée

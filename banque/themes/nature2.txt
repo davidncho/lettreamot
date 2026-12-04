@@ -1,0 +1,105 @@
+affluent:Cours d'eau qui se jette dans un autre
+agave:Plante grasse des régions chaudes
+ajonc:Arbuste épineux à fleurs jaunes
+amaryllis:Plante à grandes fleurs
+anémone:Fleur aux couleurs vives
+aubépine:Arbuste épineux à fleurs blanches
+azalée:Arbuste aux fleurs abondantes
+basalte:Roche volcanique sombre
+bégonia:Plante aux fleurs colorées
+berge:Bord d'un cours d'eau
+bonsaï:Arbre nain cultivé en pot
+bourrasque:Coup de vent violent
+butte:Petite colline
+calcaire:Roche blanche
+capucine:Fleur orangée
+cerisier:Arbre à cerises
+chèvrefeuille:Plante grimpante parfumée
+chrysanthème:Fleur d'automne
+cime:Sommet d'un arbre ou d'une montagne
+cognassier:Arbre qui donne les coings
+conifère:Arbre à aiguilles
+crocus:Petite fleur du début du printemps
+cyprès:Conifère élancé
+digitale:Plante aux fleurs en doigt de gant
+églantier:Rosier sauvage
+éboulement:Chute de rochers
+écume:Mousse blanche des vagues
+édelweiss:Fleur des hautes montagnes
+embouchure:Endroit où un fleuve se jette dans la mer
+fjord:Golfe étroit entre des montagnes
+flore:Ensemble des plantes d'une région
+faune:Ensemble des animaux d'une région
+fuchsia:Plante aux fleurs pendantes
+gardénia:Arbuste aux fleurs blanches parfumées
+genêt:Arbuste à fleurs jaunes
+géranium:Fleur de balcon
+giboulée:Averse soudaine de printemps
+glaise:Terre argileuse
+granit:Roche dure et grenue
+gui:Plante qui pousse sur les arbres
+hêtraie:Forêt de hêtres
+iris:Fleur violette ou jaune
+lac:Grande étendue d'eau douce
+lagon:Étendue d'eau calme
+lichen:Organisme qui pousse sur les pierres
+liane:Plante grimpante des forêts tropicales
+lotus:Plante aquatique sacrée
+magma:Roche fondue sous la terre
+marécage:Terrain marécageux
+massif:Ensemble de montagnes
+méandre:Courbe d'un cours d'eau
+mimosa:Arbuste aux petites fleurs jaunes
+moraine:Débris rocheux d'un glacier
+myrte:Arbuste méditerranéen
+narcisse:Fleur blanche ou jaune
+noyer:Arbre qui donne les noix
+oranger:Arbre qui donne les oranges
+orme:Grand arbre au bois dur
+palmeraie:Plantation de palmiers
+pâturage:Prairie où paissent les bêtes
+pervenche:Fleur bleu-violet
+pic:Sommet pointu
+piton:Sommet en forme de pointe
+plateau:Étendue plate en hauteur
+pommeraie:Verger de pommiers
+primevère:Fleur du printemps
+quartz:Minéral transparent
+renoncule:Fleur jaune des prés
+rhododendron:Arbuste aux grandes fleurs
+rivage:Bord de mer
+rocaille:Terrain couvert de pierres
+rosier:Arbuste qui donne les roses
+sapinière:Forêt de sapins
+séquoia:Arbre géant d'Amérique
+silex:Pierre très dure
+sous-bois:Végétation sous les arbres
+souche:Base d'un arbre coupé
+stalagmite:Concrétion qui monte du sol d'une grotte
+tamaris:Arbuste des bords de mer
+taillis:Bois de jeunes arbres
+terreau:Terre riche
+tourbière:Marais où se forme la tourbe
+tremble:Peuplier aux feuilles qui frémissent
+troène:Arbuste des haies
+vallon:Petite vallée
+verdure:Végétation verte
+versant:Pente d'une montagne
+vigne:Plante qui donne le raisin
+zénith:Point du ciel au-dessus de nous
+banquise:Glace de mer
+iceberg:Bloc de glace flottant
+névé:Plaque de neige durcie
+crevasse:Fente profonde dans un glacier
+sirocco:Vent chaud du Sahara
+tramontane:Vent du nord-ouest
+blizzard:Tempête de neige
+bruine:Pluie très fine
+crachin:Petite pluie fine et serrée
+éclaircie:Moment où le ciel se dégage
+arc-boutant:Pilier d'appui
+nuée:Gros nuage
+cumulus:Nuage blanc bombé
+aurore:Lueur avant le lever du soleil
+équinoxe:Jour où la nuit égale le jour
+solstice:Jour le plus long ou le plus court

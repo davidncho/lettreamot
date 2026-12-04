@@ -1,0 +1,190 @@
+acteur:Personne qui joue un rôle au théâtre ou au cinéma
+agriculteur:Personne qui cultive la terre
+architecte:Personne qui conçoit des bâtiments
+artisan:Travailleur manuel indépendant
+astronaute:Personne qui voyage dans l'espace
+avocat:Personne qui défend en justice
+banquier:Personne qui travaille dans une banque
+berger:Personne qui garde les moutons
+bibliothécaire:Personne qui gère une bibliothèque
+bijoutier:Personne qui fabrique ou vend des bijoux
+boucher:Commerçant qui vend de la viande
+boulanger:Personne qui fait le pain
+bûcheron:Personne qui abat les arbres
+caissier:Personne qui tient une caisse
+charpentier:Ouvrier qui construit les charpentes
+chauffeur:Personne qui conduit un véhicule
+chercheur:Personne qui fait de la recherche scientifique
+chirurgien:Médecin qui opère
+coiffeur:Personne qui coupe les cheveux
+comptable:Personne qui tient les comptes
+cordonnier:Personne qui répare les chaussures
+couturier:Personne qui crée des vêtements
+cuisinier:Personne qui prépare les repas
+danseur:Personne qui danse
+dentiste:Médecin qui soigne les dents
+designer:Personne qui conçoit des objets
+détective:Enquêteur privé
+diplomate:Représentant d'un pays à l'étranger
+directeur:Personne qui dirige
+écrivain:Auteur de livres
+électricien:Ouvrier qui installe l'électricité
+éleveur:Personne qui élève des animaux
+enseignant:Personne qui enseigne
+facteur:Personne qui distribue le courrier
+fermier:Personne qui exploite une ferme
+fleuriste:Commerçant qui vend des fleurs
+forgeron:Artisan qui travaille le fer
+garagiste:Personne qui répare les voitures
+gendarme:Militaire chargé de la sécurité publique
+géologue:Spécialiste des roches
+guide:Personne qui accompagne les visiteurs
+horloger:Personne qui répare les montres
+hôtesse:Personne qui accueille
+infirmier:Personne qui soigne les malades
+informaticien:Spécialiste des ordinateurs
+ingénieur:Personne qui conçoit des projets techniques
+jardinier:Personne qui entretient les jardins
+journaliste:Personne qui informe le public
+juge:Magistrat qui rend la justice
+libraire:Commerçant qui vend des livres
+maçon:Ouvrier qui construit en pierres ou en briques
+magicien:Artiste qui fait des tours de magie
+maire:Personne élue à la tête d'une commune
+marin:Personne qui navigue
+mécanicien:Personne qui répare les moteurs
+médecin:Personne qui soigne les malades
+menuisier:Artisan qui travaille le bois
+militaire:Membre de l'armée
+moniteur:Personne qui encadre une activité
+musicien:Personne qui joue de la musique
+notaire:Officier qui rédige les actes officiels
+opticien:Personne qui vend des lunettes
+ouvrier:Personne qui fait un travail manuel
+pâtissier:Personne qui fait des gâteaux
+peintre:Personne qui peint
+pêcheur:Personne qui pêche
+pharmacien:Personne qui vend des médicaments
+photographe:Personne qui prend des photos
+pilote:Personne qui conduit un avion ou une voiture de course
+plombier:Ouvrier qui installe les tuyaux
+poissonnier:Commerçant qui vend du poisson
+policier:Agent qui fait respecter la loi
+pompier:Personne qui combat les incendies
+potier:Artisan qui fabrique des poteries
+professeur:Personne qui enseigne
+psychologue:Spécialiste du comportement et de l'esprit
+reporter:Journaliste de terrain
+sculpteur:Artiste qui sculpte
+secrétaire:Personne qui gère le courrier et les agendas
+serveur:Personne qui sert au restaurant
+soldat:Membre de l'armée
+styliste:Personne qui crée des modèles de vêtements
+tailleur:Artisan qui fait des vêtements sur mesure
+technicien:Spécialiste d'une technique
+vendeur:Personne qui vend
+vétérinaire:Médecin des animaux
+vigneron:Personne qui cultive la vigne
+pédiatre:Médecin des enfants
+sage-femme:Personne qui aide à l'accouchement
+kinésithérapeute:Spécialiste de la rééducation par le mouvement
+ambulancier:Conducteur d'ambulance
+apiculteur:Éleveur d'abeilles
+archéologue:Spécialiste des vestiges anciens
+astronome:Personne qui étudie les astres
+avocate:Femme qui défend en justice
+biologiste:Spécialiste du vivant
+boxeur:Sportif qui pratique la boxe
+brocanteur:Marchand d'objets anciens
+cameraman:Personne qui tient la caméra
+chanteur:Personne qui chante
+chimiste:Spécialiste de la chimie
+clown:Artiste comique du cirque
+commerçant:Personne qui tient un commerce
+conducteur:Personne qui conduit
+contrôleur:Personne qui vérifie les billets
+couvreur:Ouvrier qui pose les toitures
+douanier:Agent qui contrôle les frontières
+éboueur:Personne qui ramasse les ordures
+économiste:Spécialiste de l'économie
+éditeur:Personne qui publie des livres
+épicier:Commerçant qui tient une épicerie
+explorateur:Personne qui découvre des terres inconnues
+gardien:Personne qui surveille un lieu
+graphiste:Personne qui crée des images
+historien:Spécialiste de l'histoire
+illustrateur:Artiste qui dessine pour les livres
+interprète:Personne qui traduit à l'oral
+jockey:Cavalier de course
+juriste:Spécialiste du droit
+mannequin:Personne qui présente des vêtements
+manutentionnaire:Personne qui déplace des marchandises
+marchand:Personne qui vend
+matelot:Marin de base sur un navire
+météorologue:Spécialiste de la météo
+mineur:Ouvrier qui travaille dans une mine
+nourrice:Personne qui garde des enfants
+orthophoniste:Spécialiste des troubles du langage
+pasteur:Ministre du culte protestant
+paysan:Personne qui travaille la terre
+pêcheuse:Femme qui pêche
+philosophe:Personne qui réfléchit sur le monde
+physicien:Spécialiste de la physique
+pianiste:Personne qui joue du piano
+plongeur:Personne qui travaille sous l'eau ou fait la vaisselle
+poète:Auteur de poèmes
+présentateur:Personne qui anime une émission
+producteur:Personne qui produit un film ou des biens
+programmeur:Personne qui écrit des programmes
+puériculteur:Spécialiste des soins aux bébés
+radiologue:Médecin spécialiste des radiographies
+réalisateur:Personne qui dirige un film
+rédacteur:Personne qui rédige des textes
+restaurateur:Personne qui tient un restaurant
+sapeur:Soldat du génie ou pompier
+scénariste:Auteur de scénarios
+serrurier:Artisan qui fabrique et répare les serrures
+sociologue:Spécialiste de la société
+standardiste:Personne qui répond au téléphone
+steward:Membre d'équipage qui accueille les passagers
+surveillant:Personne qui surveille
+tapissier:Artisan qui recouvre les sièges
+tisserand:Artisan qui tisse
+traducteur:Personne qui traduit des textes
+urbaniste:Spécialiste de l'aménagement des villes
+vitrier:Artisan qui pose les vitres
+zoologiste:Spécialiste des animaux
+journalier:Ouvrier payé à la journée
+cantonnier:Ouvrier qui entretient les routes
+carreleur:Ouvrier qui pose le carrelage
+plâtrier:Ouvrier qui pose le plâtre
+soudeur:Ouvrier qui soude les métaux
+grutier:Conducteur de grue
+facteur:Agent qui distribue le courrier
+banquière:Femme qui travaille dans une banque
+caricaturiste:Dessinateur de caricatures
+chorégraphe:Personne qui crée des danses
+compositeur:Personne qui écrit de la musique
+dramaturge:Auteur de pièces de théâtre
+romancier:Auteur de romans
+sommelier:Spécialiste du service des vins
+traiteur:Personne qui prépare des plats à emporter
+boulangère:Femme qui fait le pain
+coiffeuse:Femme qui coupe les cheveux
+vendeuse:Femme qui vend
+infirmière:Femme qui soigne les malades
+avocat:Défenseur en justice
+entrepreneur:Personne qui crée une entreprise
+consultant:Expert qui donne des conseils
+stagiaire:Personne en formation dans une entreprise
+apprenti:Personne qui apprend un métier
+ministre:Membre du gouvernement
+député:Élu qui vote les lois
+sénateur:Membre du Sénat
+ambassadeur:Représentant d'un pays à l'étranger
+capitaine:Chef d'un navire ou d'une équipe
+commandant:Officier qui commande
+lieutenant:Officier subalterne
+sergent:Sous-officier
+amiral:Officier supérieur de la marine
+général:Officier le plus haut gradé

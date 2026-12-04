@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0f3d2e">
+<title>Mot à Mot — Le duel des lettres</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%23f6efdf'/><text x='16' y='23' font-size='20' font-family='Georgia' font-weight='700' text-anchor='middle' fill='%230f3d2e'>M</text></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="bandeau" class="bandeau cache"></div>
+<div id="toast" class="toast cache"></div>
+
+<!-- Accueil -->
+<main id="accueil" class="ecran carte-centre">
+  <div class="logo"><span class="tuile">M</span><span class="tuile">O</span><span class="tuile">T</span><span class="petit">à</span><span class="tuile">M</span><span class="tuile">O</span><span class="tuile">T</span></div>
+  <p class="sous-titre">Le duel des lettres · 2 à 8 joueurs · 3 manches</p>
+  <label class="champ">Ton pseudo<input id="pseudoAccueil" maxlength="16" autocomplete="nickname" placeholder="ex. Aïcha"></label>
+  <button id="btnCreer" class="btn principal">Créer un salon</button>
+  <p id="erreurAccueil" class="erreur"></p>
+  <details class="regles"><summary>Comment jouer ?</summary>
+    <p>Une partie se joue en <strong>3 manches</strong>. À chaque manche, un mot secret est tiré : tout le monde voit sa catégorie et une case par lettre. À ton tour, tu as <strong>30 secondes</strong> pour une seule action, puis la main passe au joueur suivant.</p>
+    <p><strong>Choisir une lettre</strong> : chaque case révélée rapporte 1 point (le O de CROCODILE : 2 points). Une lettre absente coûte 1 vie.</p>
+    <p><strong>Tenter le mot</strong> : en privé. Trouvé alors qu’il reste au moins deux lettres différentes à découvrir : <strong>12 points</strong>. La dernière lettre, choisie ou en tapant le mot : <strong>9 points</strong>. Une proposition fausse coûte 1 vie et reste secrète.</p>
+    <p>Chacun a <strong>7 vies</strong> par manche. À zéro, tu es éliminé de la manche ; le dernier joueur en lice gagne <strong>7 points</strong> (victoire technique). Si le temps s’écoule, tu passes ton tour sans perdre de vie.</p>
+    <p>Le meilleur total après 3 manches remporte la partie. E révèle aussi É, È, Ê, Ë et C révèle Ç ; tu peux taper tes propositions sans accents.</p>
+  </details>
+</main>
+
+<!-- Rejoindre -->
+<main id="rejoindre" class="ecran carte-centre cache">
+  <h1>Rejoindre le salon <span id="codeRejoindre" class="code"></span></h1>
+  <p id="nbRejoindre" class="discret"></p>
+  <div id="formRejoindre">
+    <label class="champ">Ton pseudo<input id="pseudoRejoindre" maxlength="16" autocomplete="nickname"></label>
+    <button id="btnRejoindre" class="btn principal">Entrer dans le salon</button>
+  </div>
+  <p id="erreurRejoindre" class="erreur"></p>
+  <a href="/" class="lien-discret">Créer plutôt un nouveau salon</a>
+</main>
+
+<!-- Salon d'attente -->
+<main id="salon" class="ecran cache">
+  <header class="entete"><h1>Salon <span id="codeSalon" class="code"></span></h1><span id="nbJoueurs" class="discret"></span></header>
+  <section class="bloc">
+    <h2>Invite tes amis</h2>
+    <div class="lien"><input id="lienInvitation" readonly><button id="btnCopier" class="btn">Copier</button></div>
+    <a id="btnWhatsapp" class="btn whatsapp" target="_blank" rel="noopener">Partager sur WhatsApp</a>
+  </section>
+  <section class="bloc"><h2>Joueurs</h2><ul id="listeJoueurs" class="joueurs"></ul></section>
+  <section id="reglagesHote" class="bloc">
+    <h2>Réglages</h2>
+    <label class="champ">Thème<select id="selTheme"></select></label>
+    <label class="champ">Difficulté<select id="selDiff"></select></label>
+    <p id="infoReglages" class="discret"></p>
+    <button id="btnLancer" class="btn principal">Lancer la partie</button>
+    <p id="aideLancer" class="discret"></p>
+  </section>
+  <section id="attenteInvite" class="bloc cache"><p id="resumeReglages"></p><p class="discret">L'organisateur va lancer la partie…</p></section>
+</main>
+
+<!-- Partie -->
+<main id="jeu" class="ecran cache">
+  <header class="barre-jeu"><span id="infoManche" class="manche"></span><span id="infoCategorie" class="categorie"></span></header>
+  <div class="chrono-ligne"><div id="chronoBarre" class="chrono-barre"><i></i></div><span id="chronoTexte" class="chrono-texte"></span></div>
+  <ol id="ordre" class="ordre"></ol>
+  <div id="motCache" class="mot" aria-live="polite"></div>
+  <p id="message" class="message"></p>
+  <p id="alerteVie" class="alerte-vie cache">Dernière vie — toute erreur t’élimine de la manche.</p>
+  <div id="zoneLettres">
+    <div id="clavier" class="clavier"></div>
+    <button id="btnTenter" class="btn tenter">Tenter le mot · 12 pts</button>
+  </div>
+  <div id="zoneTentative" class="tentative cache">
+    <p class="discret">Ta proposition reste secrète. Le chronomètre continue.</p>
+    <div id="saisie" class="saisie" tabindex="0"></div>
+    <div id="clavierTentative" class="clavier"></div>
+    <div class="actions-tentative"><button id="btnRetour" class="btn">← Retour aux lettres</button><button id="btnValider" class="btn principal">Valider</button></div>
+  </div>
+  <div id="essayees" class="essayees"></div>
+  <button id="btnQuitter" class="lien-discret">Quitter le salon</button>
+</main>
+
+<!-- Fin de manche / fin de partie -->
+<div id="fin" class="voile cache">
+  <div class="carte-fin">
+    <p id="finEtape" class="discret"></p>
+    <p id="finTitre" class="fin-titre"></p>
+    <div id="finMot" class="mot"></div>
+    <p id="finDefinition" class="definition"></p>
+    <div class="table-defile"><table class="scores"><thead id="finTete"></thead><tbody id="finScores"></tbody></table></div>
+    <button id="btnSuivante" class="btn principal">Manche suivante</button>
+    <p id="finAide" class="discret"></p>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

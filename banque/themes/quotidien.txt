@@ -1,0 +1,193 @@
+anniversaire:Jour où l'on fête sa naissance
+appartement:Logement dans un immeuble
+argent:Moyen de paiement
+balcon:Plateforme ouverte sur une façade
+banque:Établissement qui garde l'argent
+boulangerie:Magasin où l'on achète le pain
+cadeau:Objet offert
+calendrier:Tableau des jours
+chambre:Pièce où l'on dort
+cinéma:Salle où l'on projette des films
+cuisine:Pièce où l'on prépare les repas
+courrier:Lettres reçues ou envoyées
+couloir:Passage étroit dans un logement
+dimanche:Dernier jour de la semaine
+douche:Jet d'eau pour se laver
+école:Lieu où l'on apprend
+escalier:Suite de marches
+facture:Document qui indique une somme à payer
+famille:Parents et enfants
+fête:Célébration joyeuse
+garage:Abri pour la voiture
+grenier:Pièce sous le toit
+hôpital:Lieu où l'on soigne les malades
+immeuble:Grand bâtiment d'habitation
+jardin:Terrain cultivé près de la maison
+journal:Publication d'informations
+lessive:Lavage du linge
+loisir:Temps libre pour se distraire
+lundi:Premier jour de la semaine
+magasin:Lieu où l'on vend
+maison:Bâtiment où l'on habite
+marché:Lieu de vente en plein air
+matin:Début de la journée
+mairie:Bâtiment de l'administration municipale
+ménage:Entretien de la maison
+mercredi:Troisième jour de la semaine
+minuit:Milieu de la nuit
+monnaie:Pièces et petits billets
+nuit:Moment où il fait noir
+pharmacie:Magasin de médicaments
+piscine:Bassin pour nager
+poste:Établissement du courrier
+quartier:Partie d'une ville
+rendez-vous:Rencontre à une heure convenue
+repas:Nourriture prise à heure fixe
+réveil:Fait de se réveiller
+salon:Pièce où l'on reçoit
+samedi:Sixième jour de la semaine
+semaine:Période de sept jours
+sieste:Petit somme après le repas
+soirée:Fin de journée ou fête du soir
+supermarché:Grand magasin en libre-service
+téléphone:Appareil pour appeler
+toilettes:Pièce des W.-C.
+travail:Activité professionnelle
+vacances:Période de repos
+vendredi:Cinquième jour de la semaine
+voisin:Personne qui habite à côté
+week-end:Samedi et dimanche
+mardi:Deuxième jour de la semaine
+jeudi:Quatrième jour de la semaine
+janvier:Premier mois de l'année
+février:Deuxième mois de l'année
+mars:Troisième mois de l'année
+avril:Quatrième mois de l'année
+juin:Sixième mois de l'année
+juillet:Septième mois de l'année
+août:Huitième mois de l'année
+septembre:Neuvième mois de l'année
+octobre:Dixième mois de l'année
+novembre:Onzième mois de l'année
+décembre:Dernier mois de l'année
+achat:Ce que l'on achète
+adresse:Indication du lieu où l'on habite
+agenda:Carnet où l'on note ses rendez-vous
+ascenseur:Appareil qui monte entre les étages
+baignade:Fait de se baigner
+bibliothèque:Lieu de prêt de livres
+bricolage:Petits travaux manuels
+budget:Prévision des dépenses
+caddie:Chariot de supermarché
+cantine:Restaurant d'école ou d'entreprise
+carte:Document ou plan
+cave:Pièce sous la maison
+chauffage:Système qui chauffe la maison
+cheminée:Foyer où l'on fait du feu
+classe:Groupe d'élèves
+clé:Objet qui ouvre la porte
+colis:Paquet envoyé par la poste
+commande:Demande d'achat
+concierge:Gardien d'immeuble
+congé:Jour de repos
+cour:Espace découvert d'un bâtiment
+coiffure:Façon d'arranger les cheveux
+déménagement:Changement de logement
+devoirs:Travail scolaire à faire à la maison
+dispute:Échange vif de reproches
+emploi:Travail rémunéré
+épicerie:Petit magasin d'alimentation
+étage:Niveau d'un bâtiment
+facteur:Personne qui apporte le courrier
+fenêtre:Ouverture vitrée
+file:Rangée de personnes qui attendent
+habitude:Manière de faire répétée
+heure:Unité de temps de soixante minutes
+invitation:Demande de venir à un événement
+jardinage:Entretien du jardin
+lettre:Message écrit envoyé
+location:Fait de louer
+loyer:Somme payée pour un logement
+mariage:Union de deux personnes
+message:Information transmise
+minute:Soixante secondes
+naissance:Venue au monde
+paiement:Fait de payer
+pelouse:Terrain couvert d'herbe tondue
+pique-nique:Repas en plein air
+politesse:Bonnes manières
+portail:Grande porte de jardin
+promenade:Marche pour le plaisir
+quotidien:Vie de tous les jours
+recette:Indications pour cuisiner
+récréation:Pause entre les cours
+réunion:Rassemblement de personnes
+rentrée:Reprise des cours ou du travail
+salaire:Argent gagné par le travail
+santé:Bon état du corps
+seconde:Soixantième de minute
+soldes:Vente à prix réduit
+sortie:Fait de sortir
+souvenir:Ce que l'on garde en mémoire
+sommeil:État de celui qui dort
+taxe:Somme payée à l'État
+terrasse:Plateforme extérieure
+trousseau:Ensemble de clés
+urgence:Situation qui demande d'agir vite
+vaisselle:Assiettes et couverts à laver
+vêtement:Ce que l'on porte sur le corps
+ville:Grande agglomération
+visite:Fait d'aller voir quelqu'un
+voisinage:Ensemble des voisins
+bonjour:Salutation de la journée
+merci:Mot de remerciement
+sourire:Expression de joie sur le visage
+amitié:Lien d'affection entre amis
+bonheur:État de grande satisfaction
+colère:Vive irritation
+fatigue:Besoin de repos
+patience:Capacité à attendre calmement
+promesse:Engagement à faire quelque chose
+secret:Ce que l'on garde pour soi
+surprise:Événement inattendu
+tristesse:État d'une personne triste
+anniversaire:Fête de la naissance
+retraite:Fin de la vie professionnelle
+enfance:Première période de la vie
+jeunesse:Période entre l'enfance et l'âge adulte
+vieillesse:Dernière période de la vie
+bébé:Très jeune enfant
+grand-mère:Mère du père ou de la mère
+cousin:Enfant d'un oncle ou d'une tante
+neveu:Fils du frère ou de la sœur
+nièce:Fille du frère ou de la sœur
+oncle:Frère du père ou de la mère
+tante:Sœur du père ou de la mère
+parrain:Homme qui s'engage pour un enfant au baptême
+marraine:Femme qui s'engage pour un enfant au baptême
+jumeau:Enfant né en même temps qu'un autre
+mariée:Femme le jour de son mariage
+copain:Ami
+camarade:Compagnon d'école ou d'activité
+collègue:Personne qui travaille avec soi
+patron:Chef d'une entreprise
+client:Personne qui achète
+vendeur:Personne qui vend
+habitant:Personne qui vit dans un lieu
+citoyen:Membre d'un pays
+touriste:Personne qui voyage pour le plaisir
+étudiant:Personne qui fait des études
+élève:Personne qui va à l'école
+écolier:Enfant qui va à l'école primaire
+lycée:Établissement d'enseignement secondaire
+collège:Établissement après l'école primaire
+université:Établissement d'enseignement supérieur
+diplôme:Document qui certifie des études
+examen:Épreuve de contrôle
+note:Évaluation chiffrée
+cartable:Sac d'écolier
+dictée:Exercice d'orthographe
+leçon:Ce que l'on apprend
+crayon:Outil pour écrire
+gomme:Objet pour effacer
+tableau:Grande surface où écrit le professeur

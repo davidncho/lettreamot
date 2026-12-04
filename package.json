@@ -1,0 +1,14 @@
+{
+  "name": "mot-a-mot",
+  "version": "1.0.0",
+  "description": "Mot à Mot — Le duel des lettres : jeu de mot caché multijoueur au tour par tour",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "banque": "python3 banque/construire.py",
+    "test": "python3 tests/e2e.py"
+  },
+  "license": "MIT",
+  "dependencies": { "ws": "^8.23.1" },
+  "engines": { "node": ">=18" }
+}

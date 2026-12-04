@@ -1,0 +1,101 @@
+accordeur:Personne qui accorde les pianos
+aiguilleur:Agent qui règle la circulation des trains ou des avions
+animateur:Personne qui anime un groupe ou une émission
+antiquaire:Marchand d'objets anciens
+arboriculteur:Personne qui cultive les arbres fruitiers
+armateur:Propriétaire de navires
+assureur:Personne qui vend des assurances
+auditeur:Personne qui contrôle les comptes
+aviateur:Pilote d'avion
+bagagiste:Personne qui porte les bagages
+barman:Personne qui sert au bar
+batelier:Personne qui conduit un bateau sur une rivière
+bijoutier:Marchand de bijoux
+blanchisseur:Personne qui lave le linge
+brancardier:Personne qui porte les brancards
+brasseur:Personne qui fabrique la bière
+caméraman:Opérateur de prise de vues
+carrossier:Personne qui répare les carrosseries
+cartographe:Personne qui dessine les cartes
+charcutier:Commerçant qui vend de la charcuterie
+chocolatier:Artisan du chocolat
+cinéaste:Réalisateur de films
+coach:Entraîneur
+convoyeur:Personne qui accompagne un transport
+coursier:Personne qui fait les courses et livraisons
+crêpier:Personne qui fait des crêpes
+croupier:Employé qui mène les jeux au casino
+déménageur:Personne qui fait les déménagements
+dessinateur:Personne qui dessine
+diététicien:Spécialiste de l'alimentation
+docker:Ouvrier du port
+ébéniste:Artisan qui fabrique des meubles fins
+électronicien:Spécialiste de l'électronique
+encadreur:Artisan qui encadre les tableaux
+esthéticienne:Spécialiste des soins de beauté
+fabricant:Personne qui fabrique
+fermière:Femme qui tient une ferme
+fromager:Personne qui fait ou vend des fromages
+géomètre:Personne qui mesure les terrains
+glacier:Personne qui fait des glaces
+guichetier:Employé d'un guichet
+herboriste:Personne qui vend des plantes médicinales
+hôtelier:Personne qui tient un hôtel
+huissier:Officier qui fait exécuter les décisions de justice
+imprimeur:Personne qui imprime
+inspecteur:Personne qui contrôle ou enquête
+instituteur:Maître d'école
+joaillier:Artisan des bijoux précieux
+livreur:Personne qui livre
+luthier:Fabricant d'instruments à cordes
+magasinier:Personne qui gère un entrepôt
+majordome:Chef des domestiques
+maraîcher:Cultivateur de légumes
+maréchal:Artisan qui ferre les chevaux
+masseur:Personne qui fait des massages
+meunier:Personne qui fait la farine
+modiste:Personne qui fait des chapeaux
+moniteur:Personne qui encadre une activité
+nageur:Sauveteur ou sportif de natation
+navigateur:Personne qui navigue
+océanographe:Spécialiste des océans
+opérateur:Personne qui fait fonctionner une machine
+orfèvre:Artisan de l'or et de l'argent
+ostéopathe:Thérapeute des articulations
+palefrenier:Personne qui soigne les chevaux
+parfumeur:Créateur de parfums
+paysagiste:Personne qui crée des jardins
+peintre:Artiste ou ouvrier qui peint
+photographe:Personne qui prend des photos
+pisteur:Personne qui entretient les pistes de ski
+podologue:Spécialiste des pieds
+policière:Femme agent de police
+pompiste:Personne qui sert l'essence
+portier:Personne qui garde l'entrée
+préparateur:Personne qui prépare
+proviseur:Directeur de lycée
+quincaillier:Marchand d'outils
+ramoneur:Personne qui nettoie les cheminées
+réceptionniste:Personne qui accueille les clients
+régisseur:Personne qui organise un spectacle
+relieur:Artisan qui relie les livres
+rémouleur:Personne qui aiguise les couteaux
+routier:Conducteur de camion
+sauveteur:Personne qui porte secours
+scaphandrier:Plongeur à casque
+serveuse:Femme qui sert au restaurant
+sondeur:Personne qui fait des sondages
+tanneur:Artisan qui travaille les peaux
+taxidermiste:Personne qui empaille les animaux
+teinturier:Personne qui nettoie et teint les vêtements
+terrassier:Ouvrier qui creuse le sol
+toiletteur:Personne qui fait la toilette des animaux
+torero:Personne qui combat le taureau
+trader:Personne qui achète et vend sur les marchés
+tuteur:Personne qui guide un élève
+vacher:Personne qui garde les vaches
+vannier:Artisan qui tresse l'osier
+viticulteur:Personne qui cultive la vigne
+voiturier:Personne qui gare les voitures
+webmestre:Personne qui gère un site internet
+zoothérapeute:Personne qui soigne avec l'aide des animaux

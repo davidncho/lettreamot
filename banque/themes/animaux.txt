@@ -1,0 +1,266 @@
+abeille:Insecte qui produit le miel et la cire
+agneau:Petit de la brebis
+aigle:Grand rapace aux serres puissantes
+alligator:Grand reptile d'Amérique proche du crocodile
+alouette:Petit oiseau des champs au chant mélodieux
+anaconda:Grand serpent constricteur d'Amérique du Sud
+anchois:Petit poisson de mer souvent conservé dans le sel
+anguille:Poisson allongé au corps glissant
+antilope:Mammifère ruminant rapide aux longues cornes
+araignée:Animal à huit pattes qui tisse une toile
+autruche:Grand oiseau coureur qui ne vole pas
+baleine:Très grand mammifère marin
+blaireau:Mammifère nocturne qui creuse des terriers
+bécasse:Oiseau au long bec droit des bois humides
+belette:Petit mammifère carnivore au corps fin
+bison:Grand bovidé sauvage à bosse et crinière
+bouquetin:Chèvre sauvage des montagnes aux longues cornes
+bourdon:Gros insecte velu proche de l'abeille
+brebis:Femelle du mouton
+buffle:Grand bovin sauvage d'Afrique ou d'Asie
+cabri:Petit de la chèvre
+cachalot:Grand cétacé à grosse tête carrée
+caille:Petit oiseau migrateur des champs
+calamar:Mollusque marin à dix bras
+caméléon:Reptile qui change de couleur
+canard:Oiseau aquatique au bec plat
+canari:Petit oiseau jaune chanteur
+caniche:Chien à poils frisés
+capucin:Petit singe d'Amérique du Sud
+caribou:Renne d'Amérique du Nord
+castor:Rongeur qui construit des barrages
+chacal:Mammifère carnivore proche du loup
+chameau:Mammifère du désert à deux bosses
+chamois:Ruminant agile des montagnes
+chardonneret:Petit oiseau chanteur au masque rouge
+chauve-souris:Mammifère volant nocturne
+chenille:Larve du papillon
+cheval:Grand mammifère domestique que l'on monte
+chevreuil:Petit cervidé des forêts
+chèvre:Ruminant domestique qui donne du lait
+chien:Animal domestique, fidèle compagnon de l'homme
+chimpanzé:Grand singe d'Afrique très intelligent
+chinchilla:Petit rongeur à fourrure très douce
+chouette:Rapace nocturne sans aigrettes
+cigale:Insecte qui chante l'été
+cigogne:Grand oiseau migrateur aux longues pattes
+cobra:Serpent venimeux qui dresse son cou
+coccinelle:Petit insecte rouge à points noirs
+cochon:Mammifère domestique élevé pour sa viande
+colibri:Minuscule oiseau capable de voler sur place
+colombe:Oiseau blanc, symbole de paix
+condor:Grand vautour des Andes
+coq:Mâle de la poule
+corbeau:Grand oiseau noir au cri rauque
+corneille:Oiseau noir plus petit que le corbeau
+coucou:Oiseau qui pond dans le nid des autres
+couleuvre:Serpent non venimeux
+crabe:Crustacé qui marche de côté
+crapaud:Amphibien à la peau granuleuse
+crevette:Petit crustacé marin
+criquet:Insecte sauteur qui vit en essaims
+crocodile:Grand reptile des fleuves tropicaux
+cygne:Oiseau aquatique au long cou gracieux
+dauphin:Mammifère marin réputé intelligent
+dindon:Grand oiseau de basse-cour
+dromadaire:Chameau à une seule bosse
+écureuil:Rongeur roux à la queue en panache
+éléphant:Plus grand mammifère terrestre, doté d'une trompe
+émeu:Grand oiseau coureur d'Australie
+escargot:Mollusque à coquille qui avance lentement
+espadon:Poisson au rostre en forme d'épée
+étalon:Cheval mâle reproducteur
+étourneau:Oiseau noir tacheté qui vit en grandes bandes
+faisan:Oiseau au plumage coloré chassé en forêt
+faucon:Rapace rapide utilisé pour la chasse
+fauvette:Petit oiseau chanteur des buissons
+flamant:Échassier rose au long cou
+fouine:Petit carnivore au corps allongé
+fourmi:Petit insecte qui vit en colonie
+frelon:Grosse guêpe
+furet:Petit carnivore domestiqué pour la chasse
+gazelle:Antilope gracieuse et rapide
+geai:Oiseau au plumage bleu vif sur l'aile
+gecko:Petit lézard capable de grimper aux murs
+gibbon:Singe aux très longs bras
+girafe:Mammifère au très long cou
+goéland:Grand oiseau de mer
+gorille:Plus grand des singes
+grenouille:Amphibien sauteur à la peau lisse
+grillon:Insecte qui chante la nuit
+grizzli:Grand ours brun d'Amérique du Nord
+guépard:Félin le plus rapide du monde
+guêpe:Insecte rayé jaune et noir qui pique
+hamster:Petit rongeur domestique aux bajoues
+hanneton:Gros insecte volant brun
+hareng:Poisson de mer vivant en bancs
+hérisson:Petit mammifère couvert de piquants
+héron:Échassier au long bec des zones humides
+hibou:Rapace nocturne à aigrettes
+hippopotame:Grand mammifère qui vit dans l'eau
+hirondelle:Oiseau migrateur annonçant le printemps
+homard:Grand crustacé marin à grosses pinces
+huître:Mollusque marin à coquille rugueuse
+hyène:Carnivore africain au rire caractéristique
+iguane:Grand lézard herbivore
+jaguar:Grand félin tacheté d'Amérique
+jument:Femelle du cheval
+kangourou:Marsupial sauteur d'Australie
+koala:Marsupial qui mange des feuilles d'eucalyptus
+lama:Ruminant des Andes
+langouste:Crustacé marin sans grosses pinces
+lapin:Petit mammifère aux longues oreilles
+lézard:Petit reptile qui aime le soleil
+libellule:Insecte aux ailes transparentes
+lièvre:Mammifère rapide proche du lapin
+limace:Mollusque sans coquille
+lion:Grand félin à crinière, roi des animaux
+loutre:Mammifère aquatique au pelage dense
+louveteau:Petit du loup
+lynx:Félin sauvage aux oreilles à pinceaux
+macaque:Singe d'Asie ou d'Afrique du Nord
+maquereau:Poisson de mer au dos rayé
+marmotte:Rongeur des montagnes qui hiberne
+martinet:Oiseau aux ailes en faux qui vole sans cesse
+méduse:Animal marin gélatineux qui pique
+merle:Oiseau noir au bec jaune
+mésange:Petit oiseau aux couleurs vives
+mille-pattes:Animal au corps segmenté et aux nombreuses pattes
+moineau:Petit oiseau brun très commun
+morse:Mammifère marin à longues défenses
+mouche:Insecte volant très commun
+mouette:Oiseau de mer plus petit que le goéland
+moufette:Petit mammifère qui projette un liquide malodorant
+mouton:Ruminant élevé pour sa laine
+mulet:Hybride de l'âne et de la jument
+musaraigne:Minuscule mammifère au museau pointu
+narval:Cétacé à longue défense torsadée
+orang-outan:Grand singe roux d'Asie
+orque:Grand cétacé noir et blanc
+otarie:Mammifère marin à oreilles visibles
+ours:Grand mammifère au pelage épais
+oursin:Animal marin couvert de piquants
+panda:Ours noir et blanc qui mange du bambou
+panthère:Grand félin à la robe tachetée
+papillon:Insecte aux ailes colorées
+paon:Oiseau dont le mâle fait la roue
+perche:Poisson d'eau douce à nageoire épineuse
+perdrix:Oiseau gibier des champs
+perroquet:Oiseau coloré capable d'imiter la voix
+phoque:Mammifère marin sans oreilles visibles
+pieuvre:Mollusque marin à huit bras
+pigeon:Oiseau très commun des villes
+pingouin:Oiseau marin noir et blanc de l'hémisphère Nord
+piranha:Poisson carnivore aux dents tranchantes
+poisson:Animal aquatique qui respire par des branchies
+poney:Cheval de petite taille
+porc-épic:Rongeur couvert de longs piquants
+poulain:Petit du cheval
+poule:Femelle du coq qui pond des œufs
+poulpe:Autre nom de la pieuvre
+puce:Petit insecte sauteur parasite
+puma:Grand félin d'Amérique
+python:Grand serpent constricteur
+raie:Poisson plat en forme de losange
+raton:Petit mammifère nocturne d'Amérique
+renard:Carnivore roux à la queue touffue
+renne:Cervidé des régions froides
+requin:Grand poisson marin aux dents acérées
+rhinocéros:Gros mammifère à une ou deux cornes
+rossignol:Oiseau réputé pour son chant nocturne
+rouge-gorge:Petit oiseau à la poitrine orange
+sanglier:Porc sauvage des forêts
+sardine:Petit poisson de mer vivant en bancs
+saumon:Poisson qui remonte les rivières pour frayer
+sauterelle:Insecte sauteur aux longues pattes
+scarabée:Insecte à carapace dure
+scorpion:Animal à pinces et à queue venimeuse
+serpent:Reptile sans pattes
+singe:Mammifère primate agile
+sole:Poisson plat apprécié en cuisine
+souris:Petit rongeur
+tapir:Mammifère à courte trompe
+taupe:Petit mammifère qui creuse des galeries
+taureau:Mâle de la vache
+tigre:Grand félin rayé d'Asie
+tortue:Reptile protégé par une carapace
+toucan:Oiseau tropical au grand bec coloré
+tourterelle:Oiseau proche du pigeon au chant doux
+truite:Poisson d'eau douce tacheté
+vache:Ruminant domestique qui donne du lait
+vautour:Rapace qui se nourrit de charognes
+ver:Petit animal au corps mou et allongé
+vipère:Serpent venimeux d'Europe
+zèbre:Équidé d'Afrique au pelage rayé
+albatros:Grand oiseau marin aux ailes immenses
+antilope:Ruminant élancé des savanes
+bélier:Mâle de la brebis
+bichon:Petit chien à poils longs
+bouvreuil:Petit oiseau à la poitrine rouge
+cafard:Insecte nocturne des maisons
+canneton:Petit du canard
+chaton:Petit du chat
+chiot:Petit du chien
+cobaye:Petit rongeur aussi appelé cochon d'Inde
+crustacé:Animal à carapace comme le crabe
+dinde:Femelle du dindon
+dorade:Poisson de mer aux reflets dorés
+fourmilier:Mammifère qui mange des fourmis avec sa longue langue
+gardon:Petit poisson d'eau douce
+gnou:Grande antilope d'Afrique
+lamantin:Mammifère aquatique herbivore
+lionceau:Petit du lion
+loriot:Oiseau jaune et noir
+manchot:Oiseau marin de l'Antarctique qui ne vole pas
+mustang:Cheval sauvage d'Amérique
+ocelot:Petit félin tacheté d'Amérique
+okapi:Mammifère africain proche de la girafe
+orvet:Lézard sans pattes ressemblant à un serpent
+pélican:Oiseau à grande poche sous le bec
+phacochère:Sanglier d'Afrique aux grandes défenses
+pivert:Oiseau qui frappe les troncs avec son bec
+raton-laveur:Petit mammifère masqué qui lave sa nourriture
+salamandre:Amphibien noir et jaune
+sangsue:Ver qui suce le sang
+suricate:Petit mammifère du désert qui se tient debout
+termite:Insecte qui ronge le bois
+thon:Grand poisson de mer très consommé
+vison:Petit carnivore à fourrure précieuse
+wapiti:Grand cerf d'Amérique du Nord
+cerf:Grand cervidé aux bois ramifiés
+biche:Femelle du cerf
+faon:Petit de la biche
+loup:Carnivore sauvage qui vit en meute
+chat:Félin domestique
+âne:Équidé aux longues oreilles
+mammouth:Éléphant préhistorique laineux
+dinosaure:Grand reptile disparu
+ornithorynque:Mammifère à bec de canard qui pond des œufs
+pangolin:Mammifère couvert d'écailles
+tatou:Mammifère protégé par une carapace
+paresseux:Mammifère très lent qui vit dans les arbres
+belouga:Cétacé blanc des mers froides
+carpe:Poisson d'eau douce à barbillons
+brochet:Poisson carnivore d'eau douce
+lombric:Ver de terre
+mygale:Grosse araignée velue
+moustique:Insecte piqueur
+papillon:Insecte aux ailes colorées
+puceron:Minuscule insecte parasite des plantes
+vipère:Serpent venimeux
+hermine:Petit carnivore au pelage blanc l'hiver
+lémurien:Primate de Madagascar
+marsouin:Petit cétacé proche du dauphin
+gerboise:Petit rongeur sauteur du désert
+alpaga:Camélidé des Andes à laine fine
+autour:Rapace diurne des forêts
+crotale:Serpent à sonnette
+hippocampe:Petit poisson à tête de cheval
+mante:Insecte prédateur aux pattes avant repliées
+pintade:Oiseau de basse-cour au plumage tacheté
+étourneau:Passereau grégaire
+caneton:Petit du canard
+guépard:Félin très rapide
+anémone:Animal marin aux tentacules colorés
+corail:Animal marin formant des récifs
+éponge:Animal marin poreux

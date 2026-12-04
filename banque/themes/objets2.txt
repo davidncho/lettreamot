@@ -1,0 +1,172 @@
+abat-jour:Écran qui adoucit la lumière d'une lampe
+accoudoir:Appui pour le bras
+aérosol:Bombe qui projette un liquide en fines gouttes
+agrafe:Petite pièce métallique pour attacher des feuilles
+alarme:Signal qui avertit d'un danger
+anneau:Cercle de métal
+antenne:Tige qui capte les ondes
+applique:Lampe fixée au mur
+aquarium:Bassin vitré
+attache:Ce qui sert à attacher
+badge:Insigne porté sur un vêtement
+bahut:Meuble de rangement bas
+banquette:Siège long rembourré
+barrette:Pince pour les cheveux
+bassine:Grand récipient rond
+bavoir:Petite serviette pour bébé
+berceau:Lit de bébé
+bibelot:Petit objet décoratif
+bocal:Pot en verre
+bonnet:Coiffure souple sans bords
+bougeoir:Support pour bougie
+bouillotte:Récipient d'eau chaude pour se réchauffer
+brouette:Petite caisse à une roue
+buffet:Meuble de salle à manger
+bureau:Meuble pour écrire
+cabas:Sac à provisions
+cafetière:Appareil pour le café
+canne:Bâton pour s'appuyer en marchant
+caisse:Grande boîte
+carillon:Ensemble de cloches
+casier:Meuble à compartiments
+cassette:Boîtier contenant une bande magnétique
+chaînette:Petite chaîne
+chandelier:Support à plusieurs bougies
+chaudron:Grand récipient de métal
+chevalière:Bague à plateau gravé
+clairon:Instrument de cuivre militaire
+clochette:Petite cloche
+coquetier:Support pour l'œuf à la coque
+cordon:Petite corde
+coupelle:Petite coupe
+couvercle:Ce qui ferme un récipient
+crayon:Outil pour écrire
+crochet:Tige recourbée
+dentier:Prothèse dentaire
+diadème:Bijou porté sur la tête
+disquette:Ancien support informatique
+dossier:Chemise pour documents
+écritoire:Nécessaire pour écrire
+écrou:Pièce qui se visse sur un boulon
+égouttoir:Support pour faire sécher la vaisselle
+encrier:Petit récipient pour l'encre
+escarpin:Chaussure élégante à talon
+étau:Outil pour serrer une pièce
+fauteuil:Siège à bras
+fermeture:Système pour fermer
+feutre:Crayon à pointe de feutre
+flûte:Verre haut et étroit
+fronde:Arme pour lancer des pierres
+gamelle:Récipient pour emporter son repas
+gilet:Vêtement sans manches
+girouette:Plaque qui indique le sens du vent
+gobelet:Verre sans pied
+grelot:Petite boule qui tinte
+guéridon:Petite table ronde
+hameçon:Crochet de pêche
+horloge:Grande pendule
+houppette:Petite touffe pour poudrer
+interphone:Appareil pour parler entre deux pièces
+jarretelle:Bande élastique qui tient un bas
+jerrican:Bidon portatif
+judas:Petit trou pour voir à travers une porte
+lampion:Lanterne de papier
+lingette:Petite serviette jetable
+loquet:Fermeture simple d'une porte
+lucarne:Petite fenêtre dans un toit
+magnétoscope:Appareil qui enregistre des vidéos
+maillet:Marteau en bois
+manivelle:Levier coudé qu'on tourne
+mappemonde:Carte du monde
+massue:Gros bâton
+mèche:Cordon d'une bougie
+médaillon:Bijou rond qui s'ouvre
+meuble:Objet qui garnit une pièce
+minuteur:Appareil qui mesure une durée
+mitaine:Gant sans doigts
+mortier:Bol pour piler
+moufle:Gant à un seul doigt pour le pouce
+mousqueton:Anneau à fermoir
+nappe:Linge de table
+niche:Abri du chien
+oreillette:Petit écouteur
+paillasse:Plan de travail
+pantalon:Vêtement à deux jambes
+paquet:Objet emballé
+parasol:Grand parapluie contre le soleil
+passoire:Ustensile percé
+patère:Crochet pour suspendre
+pelote:Boule de fil
+pendentif:Bijou suspendu à une chaîne
+penderie:Armoire où l'on suspend les vêtements
+pichet:Petite cruche
+pilon:Instrument pour écraser
+pinces:Outil à deux branches
+plumeau:Ustensile à plumes pour épousseter
+pochette:Petit sac plat
+poignard:Petit couteau à lame pointue
+porte-clés:Anneau pour réunir les clés
+pupitre:Petit bureau incliné
+quinquet:Ancienne lampe à huile
+rallonge:Fil électrique supplémentaire
+rasoir:Instrument pour se raser
+récipient:Objet qui contient
+remorque:Véhicule tiré
+réveille-matin:Réveil
+rouleau:Cylindre
+sablier:Instrument qui mesure le temps
+salière:Petit récipient à sel
+sandale:Chaussure ouverte
+seringue:Instrument pour injecter
+sommier:Base du lit
+soucoupe:Petite assiette sous la tasse
+store:Rideau qui s'enroule
+tamis:Instrument pour filtrer
+tasseau:Petite pièce de bois de soutien
+thermos:Bouteille isotherme
+timbale:Gobelet de métal
+tisonnier:Tige pour attiser le feu
+toque:Coiffure de cuisinier
+tournebroche:Appareil qui fait tourner la viande
+traversin:Long oreiller
+tréteau:Support pour une table
+trépied:Support à trois pieds
+tricot:Vêtement tricoté
+truelle:Outil du maçon
+tuile:Plaque de terre cuite du toit
+tutu:Jupe de danseuse
+urne:Boîte pour voter
+ustensile:Petit objet de cuisine
+vaporisateur:Appareil qui projette un liquide en fines gouttes
+veilleuse:Petite lampe pour la nuit
+vélux:Fenêtre de toit
+vestibule:Entrée d'une maison
+vitrine:Devanture vitrée
+wagonnet:Petit chariot sur rails
+zip:Fermeture à glissière
+blouson:Veste courte
+chemise:Vêtement à col et boutons
+chemisier:Chemise de femme
+costume:Ensemble veste et pantalon
+cravate:Bande nouée sous le col
+robe:Vêtement d'une seule pièce
+short:Pantalon court
+tee-shirt:Maillot à manches courtes
+pull:Vêtement tricoté chaud
+anorak:Veste imperméable à capuche
+imperméable:Manteau qui protège de la pluie
+parka:Manteau chaud à capuche
+salopette:Pantalon à bretelles
+survêtement:Tenue de sport
+chausson:Chaussure d'intérieur
+bottine:Petite botte
+botte:Chaussure montante
+basket:Chaussure de sport
+foulard:Carré de tissu porté au cou
+béret:Chapeau rond et plat
+turban:Coiffure de tissu enroulé
+casquette:Chapeau à visière
+lunette:Instrument d'optique
+broche:Bijou à épingle
+boucle:Anneau d'oreille ou fermoir
+montre:Petite horloge de poignet

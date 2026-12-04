@@ -1,0 +1,155 @@
+accueil:Fait de recevoir quelqu'un
+alimentation:Ensemble des aliments
+allocation:Somme versée par l'État
+apéro:Apéritif, familièrement
+aspiration:Désir profond
+bavardage:Conversation légère
+bénévole:Personne qui aide sans être payée
+billetterie:Lieu où l'on vend les billets
+boulot:Travail, familièrement
+brunch:Repas entre le petit-déjeuner et le déjeuner
+cabinet:Bureau d'un médecin ou d'un avocat
+caisse:Endroit où l'on paie
+canicule:Période de très forte chaleur
+carnet:Petit cahier
+cérémonie:Fête solennelle
+chantier:Lieu de construction
+chômage:Absence d'emploi
+cité:Ensemble d'immeubles ou ville
+coloc:Personne qui partage le logement
+commerce:Activité d'achat et de vente
+confort:Bien-être matériel
+conversation:Échange de paroles
+copropriété:Immeuble partagé entre plusieurs propriétaires
+corvée:Tâche pénible
+coutume:Habitude d'un groupe
+crèche:Lieu d'accueil des tout-petits
+démarche:Action pour obtenir quelque chose
+dépense:Argent dépensé
+dimanche:Jour de repos
+distraction:Activité qui amuse
+domicile:Lieu où l'on habite
+douane:Contrôle aux frontières
+économie:Argent mis de côté
+électricité:Énergie du courant
+embauche:Fait d'engager quelqu'un
+emménagement:Installation dans un logement
+entretien:Rencontre pour un emploi ou soin régulier
+épargne:Argent économisé
+excuse:Raison donnée pour se justifier
+fiançailles:Promesse de mariage
+formulaire:Document à remplir
+fourrière:Lieu où l'on emmène les voitures mal garées
+fraternité:Lien entre frères ou entre tous
+gardiennage:Surveillance d'un lieu
+garderie:Lieu où l'on garde les enfants
+goûter:Collation de l'après-midi
+guichet:Comptoir où l'on est servi
+hôtel:Établissement où l'on loge en voyage
+horaire:Heures fixées
+hygiène:Soins de propreté
+impôt:Somme versée à l'État
+inscription:Fait de s'inscrire
+jardinet:Petit jardin
+kermesse:Fête de quartier ou d'école
+lavabo:Évier de salle de bains
+lendemain:Jour suivant
+librairie:Magasin de livres
+logement:Lieu où l'on habite
+lotissement:Ensemble de maisons
+lunch:Repas léger
+maquillage:Produits de beauté pour le visage
+marmaille:Groupe d'enfants bruyants
+mobilier:Ensemble des meubles
+naissance:Venue au monde
+nettoyage:Fait de nettoyer
+nounou:Personne qui garde les enfants
+ordonnance:Prescription du médecin
+pâtisserie:Magasin de gâteaux
+pause:Arrêt momentané
+permanence:Service assuré sans interruption
+pharmacien:Personne qui vend des médicaments
+placard:Rangement encastré
+pourboire:Petite somme laissée au serveur
+préfecture:Administration d'un département
+quincaillerie:Magasin d'outils et d'objets en métal
+rangement:Fait de ranger
+réception:Accueil ou fête
+remboursement:Argent rendu
+repassage:Fait de repasser le linge
+résidence:Lieu où l'on habite
+restaurant:Lieu où l'on mange contre paiement
+retard:Arrivée après l'heure prévue
+réveillon:Repas de fête la nuit de Noël ou du Nouvel An
+routine:Habitudes répétées
+salle:Pièce d'une maison
+serrurerie:Atelier du serrurier
+shampoing:Produit pour laver les cheveux
+soin:Attention portée à quelqu'un
+sonnerie:Son d'un appareil
+stationnement:Fait de garer sa voiture
+supérette:Petit supermarché
+tabac:Commerce de cigarettes et de journaux
+tâche:Travail à faire
+téléphérique:Cabine suspendue
+tondeuse:Machine pour couper l'herbe
+tranquillité:Calme
+trajet:Chemin parcouru
+vestiaire:Lieu où l'on dépose les manteaux
+vidange:Fait de vider
+voisine:Femme qui habite à côté
+accolade:Embrassade amicale
+anecdote:Petite histoire amusante
+apprentissage:Fait d'apprendre
+attente:Fait d'attendre
+bavard:Qui parle beaucoup
+bêtise:Action peu réfléchie
+blague:Histoire drôle
+câlin:Geste de tendresse
+caprice:Envie soudaine et passagère
+chagrin:Peine
+compliment:Parole aimable
+confiance:Sentiment de sécurité envers quelqu'un
+courage:Force face au danger
+curiosité:Envie de savoir
+découverte:Fait de découvrir
+désordre:Absence de rangement
+dispute:Querelle
+émotion:Sentiment intense
+ennui:Lassitude
+espoir:Fait d'espérer
+fierté:Satisfaction de soi
+franchise:Sincérité
+gentillesse:Qualité de celui qui est gentil
+gratitude:Reconnaissance
+hasard:Ce qui arrive sans raison
+honte:Sentiment de gêne
+humour:Art de faire rire
+imagination:Faculté d'inventer
+inquiétude:Souci
+jalousie:Peur de perdre quelqu'un au profit d'un autre
+joie:Sentiment de bonheur vif
+mensonge:Parole contraire à la vérité
+nostalgie:Regret du passé
+paresse:Goût de ne rien faire
+peur:Sentiment face au danger
+plaisir:Sensation agréable
+rancune:Ressentiment durable
+respect:Considération pour quelqu'un
+rêve:Images pendant le sommeil
+rire:Expression de la gaieté
+silence:Absence de bruit
+solitude:Fait d'être seul
+souci:Préoccupation
+tendresse:Affection douce
+timidité:Manque d'assurance
+vérité:Ce qui est vrai
+conseil:Avis donné à quelqu'un
+discussion:Échange d'idées
+nouvelle:Information récente
+accident:Événement imprévu et fâcheux
+incendie:Grand feu destructeur
+panne:Arrêt de fonctionnement
+alerte:Signal de danger
+secours:Aide apportée
+voisinage:Proximité

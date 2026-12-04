@@ -1,0 +1,130 @@
+abscisse:Coordonnée horizontale d'un point
+accélération:Variation de la vitesse
+addition:Opération qui ajoute
+adrénaline:Hormone du stress
+allergie:Réaction excessive du corps
+alliage:Mélange de métaux
+ampère:Unité d'intensité électrique
+amplitude:Écart maximal d'une oscillation
+anticorps:Protéine qui défend le corps
+aorte:Grande artère du cœur
+apesanteur:Absence de poids
+arithmétique:Science des nombres
+astrophysique:Physique des astres
+bacille:Bactérie en forme de bâtonnet
+binaire:Système à deux chiffres
+biosphère:Ensemble des êtres vivants de la Terre
+bissectrice:Droite qui coupe un angle en deux
+boson:Particule élémentaire
+cartilage:Tissu souple des articulations
+catalyseur:Substance qui accélère une réaction
+centrifuge:Qui éloigne du centre
+chlorophylle:Pigment vert des plantes
+cholestérol:Graisse présente dans le sang
+cinétique:Relatif au mouvement
+clonage:Reproduction à l'identique
+coefficient:Nombre qui multiplie
+combustion:Fait de brûler
+conducteur:Matériau qui laisse passer le courant
+constellation:Groupe d'étoiles
+coordonnée:Nombre qui situe un point
+cortex:Couche externe d'un organe
+courbe:Ligne arrondie
+cyclone:Tempête tournante
+décibel:Unité d'intensité sonore
+dénominateur:Nombre sous la barre d'une fraction
+diaphragme:Muscle de la respiration
+dilatation:Augmentation de volume
+dioxyde:Composé à deux atomes d'oxygène
+distillation:Séparation par évaporation
+électrode:Conducteur d'une pile
+ellipse:Courbe ovale
+enzyme:Protéine qui accélère les réactions du corps
+épiderme:Couche externe de la peau
+équateur:Ligne qui partage la Terre en deux
+espace:Étendue où se trouvent les astres
+facteur:Nombre d'une multiplication
+fémur:Os de la cuisse
+fission:Division d'un noyau atomique
+fluor:Élément chimique
+foie:Organe qui filtre le sang
+force:Action qui modifie un mouvement
+fusion:Passage de l'état solide à l'état liquide
+gaz:État de la matière sans forme propre
+glande:Organe qui produit une substance
+glucide:Sucre
+gramme:Unité de masse
+hertz:Unité de fréquence
+hypothalamus:Région du cerveau
+immunité:Défense de l'organisme
+infrarouge:Rayonnement invisible chaud
+insuline:Hormone qui régule le sucre
+ion:Atome chargé électriquement
+isolant:Matériau qui ne conduit pas le courant
+joule:Unité d'énergie
+kelvin:Unité de température absolue
+kilomètre:Mille mètres
+larynx:Organe de la voix
+lipide:Graisse
+liquide:État de la matière qui coule
+logarithme:Fonction mathématique inverse de la puissance
+losange:Quadrilatère à quatre côtés égaux
+lymphe:Liquide clair du corps
+magnitude:Mesure de la force d'un séisme
+manomètre:Appareil qui mesure la pression
+médiane:Valeur du milieu
+membrane:Fine enveloppe
+métabolisme:Ensemble des réactions du corps
+métamorphose:Transformation complète
+millimètre:Millième de mètre
+moyenne:Valeur centrale
+mutation:Changement dans l'ADN
+nanomètre:Milliardième de mètre
+numérateur:Nombre au-dessus de la barre d'une fraction
+octogone:Figure à huit côtés
+ohm:Unité de résistance électrique
+optique:Science de la lumière
+ordonnée:Coordonnée verticale
+osmose:Passage d'un liquide à travers une membrane
+ovale:Forme d'œuf
+ozone:Gaz qui protège des rayons du soleil
+pancréas:Organe qui produit l'insuline
+parabole:Courbe en forme de U
+pendule:Masse qui oscille
+pentagone:Figure à cinq côtés
+pesanteur:Force qui attire vers la Terre
+pétrole:Huile minérale
+pigment:Substance colorée
+plasma:Partie liquide du sang
+polymère:Grande molécule formée de motifs répétés
+puissance:Produit d'un nombre par lui-même plusieurs fois
+pulsation:Battement
+quadrilatère:Figure à quatre côtés
+quantique:Relatif à la physique des particules
+radiation:Émission d'énergie
+radius:Os de l'avant-bras
+rayon:Distance du centre au bord d'un cercle
+réfraction:Déviation de la lumière
+résistance:Opposition au passage du courant
+rétine:Membrane du fond de l'œil
+rotule:Os du genou
+sédiment:Dépôt de particules
+semi-conducteur:Matériau à conduction intermédiaire
+silicium:Élément des puces électroniques
+solide:État de la matière qui garde sa forme
+soluté:Substance dissoute
+solution:Mélange homogène
+spectre:Décomposition de la lumière
+spirale:Courbe qui s'enroule
+synapse:Jonction entre deux neurones
+tangente:Droite qui touche une courbe en un point
+thorax:Partie haute du tronc
+titane:Métal léger et résistant
+trapèze:Quadrilatère à deux côtés parallèles
+tungstène:Métal des filaments d'ampoule
+ultraviolet:Rayonnement invisible du soleil
+vecteur:Segment orienté
+ventricule:Cavité du cœur
+viscosité:Résistance d'un liquide à couler
+volt:Unité de tension électrique
+zinc:Métal gris bleuté

@@ -1,0 +1,208 @@
+arbre:Grande plante à tronc de bois
+arbuste:Petit arbre
+averse:Pluie soudaine et abondante
+avalanche:Masse de neige qui dévale une pente
+banquise:Couche de glace qui flotte sur la mer
+bambou:Grande plante à tiges creuses
+bosquet:Petit groupe d'arbres
+bouleau:Arbre à écorce blanche
+bourgeon:Petite pousse d'où naissent feuilles ou fleurs
+branche:Ramification d'un arbre
+brindille:Petite branche mince et sèche
+brouillard:Nuage proche du sol qui gêne la vue
+brousse:Végétation d'arbustes des régions chaudes
+bruyère:Petite plante des landes à fleurs roses
+buisson:Touffe d'arbustes
+cactus:Plante à piquants des déserts
+canyon:Vallée étroite et profonde
+cascade:Chute d'eau
+caverne:Grande cavité dans la roche
+cèdre:Grand conifère au bois parfumé
+châtaignier:Arbre qui donne les châtaignes
+chêne:Grand arbre au bois dur qui donne des glands
+clairière:Espace dégagé dans une forêt
+coquelicot:Fleur rouge des champs
+colline:Petite élévation de terrain
+continent:Grande étendue de terre
+corail:Récif formé par de petits animaux marins
+crépuscule:Lumière du soir après le coucher du soleil
+cyclone:Violente tempête tournante
+dune:Colline de sable
+écorce:Enveloppe extérieure du tronc
+éclair:Lumière vive d'un orage
+érable:Arbre dont la sève donne un sirop
+étang:Petite étendue d'eau stagnante
+falaise:Paroi rocheuse abrupte
+feuillage:Ensemble des feuilles d'un arbre
+fleuve:Grand cours d'eau qui se jette dans la mer
+forêt:Grande étendue couverte d'arbres
+fougère:Plante sans fleurs aux grandes feuilles découpées
+galet:Caillou poli par l'eau
+geyser:Source qui projette de l'eau chaude
+glacier:Grande masse de glace en montagne
+gravier:Petits cailloux
+grêle:Pluie de grains de glace
+grotte:Cavité naturelle dans la roche
+herbe:Plante verte à tige fine
+horizon:Ligne où le ciel semble toucher la terre
+houx:Arbuste aux feuilles piquantes et baies rouges
+île:Terre entourée d'eau
+jonquille:Fleur jaune du printemps
+jungle:Forêt tropicale très dense
+lagune:Étendue d'eau salée séparée de la mer
+lavande:Plante aux fleurs violettes parfumées
+lierre:Plante grimpante toujours verte
+lilas:Arbuste aux fleurs mauves parfumées
+lune:Satellite naturel de la Terre
+marais:Terrain couvert d'eau peu profonde
+marée:Montée et descente régulière de la mer
+marguerite:Fleur blanche au cœur jaune
+mousse:Petite plante verte qui pousse sur les pierres
+muguet:Petite fleur blanche en clochettes
+nuage:Masse de vapeur d'eau dans le ciel
+oasis:Point d'eau fertile dans le désert
+océan:Très grande étendue d'eau salée
+olivier:Arbre méditerranéen qui donne les olives
+orage:Perturbation avec tonnerre et éclairs
+orchidée:Fleur exotique très raffinée
+ouragan:Tempête tropicale très violente
+pâquerette:Petite marguerite des pelouses
+pétale:Partie colorée d'une fleur
+peuplier:Grand arbre élancé des bords de rivière
+pin:Conifère aux aiguilles longues
+plage:Bord de mer couvert de sable
+plaine:Grande étendue plate
+pluie:Eau qui tombe des nuages
+pommier:Arbre qui donne les pommes
+prairie:Terrain couvert d'herbe
+racine:Partie souterraine d'une plante
+rivière:Cours d'eau
+rocher:Grande masse de pierre
+ronce:Arbuste épineux qui donne les mûres
+rosée:Gouttelettes déposées le matin sur les plantes
+roseau:Plante à longue tige des bords de l'eau
+ruisseau:Petit cours d'eau
+sable:Fins grains de roche
+sapin:Conifère que l'on décore à Noël
+saule:Arbre aux branches souples près de l'eau
+savane:Grande plaine herbeuse des tropiques
+sentier:Petit chemin
+sève:Liquide nourricier des plantes
+soleil:Étoile qui éclaire la Terre
+source:Endroit où l'eau sort de terre
+steppe:Grande plaine aride sans arbres
+tempête:Vent violent accompagné de pluie
+tilleul:Arbre aux fleurs utilisées en infusion
+tonnerre:Bruit qui accompagne l'éclair
+tornade:Tourbillon de vent destructeur
+torrent:Cours d'eau rapide de montagne
+toundra:Plaine des régions froides sans arbres
+tournesol:Grande fleur jaune qui suit le soleil
+tronc:Partie principale d'un arbre
+tulipe:Fleur colorée en forme de coupe
+vague:Ondulation de la surface de la mer
+vallée:Creux entre des montagnes
+vent:Mouvement de l'air
+verger:Terrain planté d'arbres fruitiers
+violette:Petite fleur mauve parfumée
+volcan:Montagne qui crache de la lave
+lave:Roche fondue qui sort d'un volcan
+séisme:Tremblement de terre
+montagne:Grande élévation de terrain
+désert:Région très sèche et peu peuplée
+étoile:Astre qui brille la nuit
+comète:Astre à longue queue lumineuse
+arc-en-ciel:Arc coloré qui apparaît après la pluie
+neige:Eau gelée qui tombe en flocons
+flocon:Petit cristal de neige
+givre:Fine couche de glace sur les surfaces
+verglas:Couche de glace mince sur le sol
+gel:Transformation de l'eau en glace
+brise:Vent léger
+bourrasque:Coup de vent violent et bref
+mistral:Vent froid du sud-est de la France
+sécheresse:Longue période sans pluie
+inondation:Débordement des eaux
+estuaire:Embouchure élargie d'un fleuve
+delta:Embouchure d'un fleuve en plusieurs bras
+golfe:Partie de mer qui avance dans les terres
+baie:Petite étendue de mer entourée de terre
+péninsule:Terre presque entourée d'eau
+archipel:Groupe d'îles
+récif:Rochers à fleur d'eau
+atoll:Île de corail en anneau
+lagon:Eau calme à l'intérieur d'un atoll
+crique:Petite baie
+dune:Colline de sable formée par le vent
+plateau:Étendue plane en hauteur
+sommet:Point le plus haut d'une montagne
+col:Passage entre deux montagnes
+ravin:Vallée étroite aux pentes raides
+gorge:Vallée étroite et encaissée
+grotte:Cavité souterraine
+stalactite:Concrétion qui pend du plafond d'une grotte
+cristal:Minéral transparent aux formes régulières
+caillou:Petite pierre
+argile:Terre fine et collante
+boue:Terre mêlée d'eau
+humus:Terre riche en matières décomposées
+mangrove:Forêt des côtes tropicales aux racines dans l'eau
+baobab:Arbre africain au tronc énorme
+palmier:Arbre tropical à grandes feuilles
+cocotier:Palmier qui donne les noix de coco
+eucalyptus:Arbre au feuillage parfumé
+acacia:Arbre aux fleurs jaunes ou blanches
+hêtre:Arbre au bois clair et à l'écorce lisse
+frêne:Arbre au bois souple
+marronnier:Arbre qui donne les marrons d'Inde
+platane:Arbre à l'écorce qui se détache en plaques
+mélèze:Conifère qui perd ses aiguilles l'hiver
+noisetier:Arbuste qui donne les noisettes
+cerisier:Arbre qui donne les cerises
+magnolia:Arbre aux grandes fleurs parfumées
+hortensia:Arbuste aux grosses fleurs en boule
+camélia:Arbuste aux fleurs élégantes
+pivoine:Grosse fleur aux nombreux pétales
+dahlia:Fleur d'été aux formes variées
+jasmin:Plante aux petites fleurs très parfumées
+glycine:Plante grimpante aux grappes mauves
+bleuet:Fleur bleue des champs
+myosotis:Petite fleur bleue appelée ne-m'oubliez-pas
+pissenlit:Fleur jaune aux graines qui s'envolent
+trèfle:Petite plante à trois feuilles
+ortie:Plante qui pique la peau
+chardon:Plante épineuse
+nénuphar:Plante aquatique aux feuilles flottantes
+algue:Plante aquatique
+champignon:Organisme sans chlorophylle des sous-bois
+graine:Partie d'une plante qui donne une nouvelle plante
+pollen:Poussière produite par les fleurs
+nectar:Liquide sucré des fleurs
+feuille:Organe plat et vert des plantes
+tige:Partie d'une plante qui porte les feuilles
+épine:Pointe dure sur une tige
+fleur:Partie colorée d'une plante
+printemps:Saison du renouveau
+automne:Saison où les feuilles tombent
+hiver:Saison la plus froide
+été:Saison la plus chaude
+aurore:Lumière qui précède le lever du soleil
+arc:Courbe comme celle de l'arc-en-ciel
+paysage:Étendue de pays que l'on voit
+campagne:Territoire hors des villes
+bocage:Paysage de champs entourés de haies
+lande:Terre pauvre couverte de bruyère
+haie:Rangée d'arbustes
+pépinière:Lieu où l'on cultive de jeunes plantes
+jardin:Terrain où l'on cultive fleurs et légumes
+potager:Jardin de légumes
+compost:Engrais fait de déchets végétaux
+écosystème:Ensemble d'êtres vivants et de leur milieu
+biodiversité:Diversité des espèces vivantes
+climat:Ensemble des conditions météorologiques d'une région
+météo:Prévision du temps qu'il fera
+température:Mesure du chaud et du froid
+humidité:Quantité d'eau dans l'air
+mousson:Saison des pluies en Asie
+alizé:Vent régulier des régions tropicales
+harmattan:Vent sec et chaud du Sahara

@@ -1,0 +1,275 @@
+abricot:Petit fruit orangé à noyau
+ail:Bulbe au goût fort utilisé comme condiment
+amande:Graine ovale du fruit de l'amandier
+ananas:Fruit tropical à la chair jaune et sucrée
+anchoïade:Sauce provençale aux anchois
+artichaut:Légume dont on mange le fond et les feuilles
+asperge:Légume aux longues tiges tendres
+aubergine:Légume violet à la chair blanche
+avocat:Fruit vert à la chair onctueuse
+baguette:Pain long et fin
+banane:Fruit jaune et allongé
+basilic:Herbe aromatique au parfum frais
+beignet:Pâte frite souvent sucrée
+betterave:Racine rouge au goût sucré
+beurre:Matière grasse tirée de la crème
+biscotte:Tranche de pain grillée et croustillante
+biscuit:Petit gâteau sec
+blanquette:Ragoût de viande blanche à la sauce crémeuse
+bonbon:Petite friandise sucrée
+bouillon:Liquide obtenu en faisant cuire des aliments dans l'eau
+boulette:Petite boule de viande hachée
+brioche:Pâtisserie moelleuse au beurre
+brocoli:Légume vert en petits bouquets
+brochette:Morceaux d'aliments enfilés sur une tige
+cacahuète:Graine d'arachide
+cacao:Poudre tirée des fèves du cacaoyer
+café:Boisson chaude tirée de grains torréfiés
+camembert:Fromage normand à croûte fleurie
+cannelle:Écorce aromatique au parfum sucré
+câpre:Bouton floral confit au vinaigre
+caramel:Sucre fondu et doré
+carotte:Racine orange comestible
+casserole:Récipient de cuisson à manche
+cassoulet:Plat du Sud-Ouest aux haricots blancs
+céleri:Légume aux côtes croquantes
+cerise:Petit fruit rouge à noyau
+champignon:Végétal sans feuilles dont certains se mangent
+chantilly:Crème fouettée sucrée
+chocolat:Aliment fait de cacao et de sucre
+choucroute:Chou fermenté servi avec de la charcuterie
+ciboulette:Herbe aux fines tiges au goût d'oignon
+citron:Agrume jaune acide
+citrouille:Grosse courge orange
+clafoutis:Gâteau aux cerises cuit au four
+clémentine:Petit agrume sans pépins
+compote:Fruits cuits avec du sucre
+concombre:Légume vert long et frais
+confiture:Fruits cuits longuement avec du sucre
+cornichon:Petit concombre conservé au vinaigre
+courgette:Légume vert de la famille des courges
+couscous:Semoule de blé servie avec légumes et viande
+crêpe:Galette fine de pâte cuite à la poêle
+croissant:Viennoiserie feuilletée en forme de lune
+croquette:Boulette panée et frite
+crumble:Dessert aux fruits recouvert d'une pâte sablée
+cuillère:Ustensile pour manger les liquides
+cumin:Épice aux graines parfumées
+dattes:Fruits du palmier dattier
+dessert:Plat sucré servi à la fin du repas
+échalote:Petit bulbe proche de l'oignon
+éclair:Pâtisserie allongée fourrée de crème
+endive:Légume blanc aux feuilles serrées
+entrecôte:Morceau de bœuf tiré des côtes
+épinard:Légume aux feuilles vertes
+escalope:Fine tranche de viande
+estragon:Herbe aromatique à l'arôme anisé
+farine:Poudre obtenue en moulant des céréales
+fenouil:Légume au goût anisé
+figue:Fruit sucré aux nombreuses petites graines
+flan:Dessert crémeux cuit au four
+fondue:Plat de fromage fondu partagé
+fourchette:Ustensile à dents pour piquer les aliments
+fraise:Petit fruit rouge parfumé
+framboise:Petit fruit rouge et velouté
+frites:Bâtonnets de pomme de terre frits
+fromage:Aliment fait à partir de lait caillé
+galette:Gâteau plat et rond
+gaufre:Pâtisserie cuite entre deux plaques alvéolées
+gingembre:Racine épicée et piquante
+glace:Dessert glacé à base de crème ou de fruits
+goyave:Fruit tropical parfumé
+gratin:Plat recouvert d'une croûte dorée
+groseille:Petite baie rouge acidulée
+haricot:Légume en gousse
+jambon:Viande de porc salée ou cuite
+kiwi:Fruit à peau brune et chair verte
+lasagnes:Plat de pâtes en couches gratinées
+laitue:Salade aux feuilles tendres
+lentille:Petite graine plate de légumineuse
+limonade:Boisson gazeuse citronnée
+louche:Grande cuillère pour servir la soupe
+macaron:Petit gâteau rond à la meringue d'amande
+madeleine:Petit gâteau en forme de coquille
+mangue:Fruit tropical à la chair orangée
+marmelade:Confiture d'agrumes
+marron:Châtaigne cuite et sucrée
+mayonnaise:Sauce froide à l'œuf et à l'huile
+melon:Gros fruit à la chair orange et sucrée
+menthe:Plante aromatique rafraîchissante
+meringue:Pâtisserie légère de blancs d'œufs et de sucre
+miel:Substance sucrée produite par les abeilles
+mijoter:Cuire lentement à petit feu
+moutarde:Condiment piquant à base de graines
+myrtille:Petite baie bleue
+navet:Légume racine blanc et violet
+noisette:Petit fruit sec à coque
+noix:Fruit sec à coque dure du noyer
+nougat:Confiserie aux amandes et au miel
+oignon:Bulbe au goût piquant qui fait pleurer
+olive:Petit fruit de l'olivier
+omelette:Œufs battus cuits à la poêle
+orange:Agrume juteux
+origan:Herbe aromatique méditerranéenne
+pamplemousse:Gros agrume au goût amer
+pâtes:Aliment à base de farine et d'eau, comme les spaghettis
+pastèque:Gros fruit vert à la chair rouge
+pâté:Préparation de viande hachée cuite
+pêche:Fruit à peau duveteuse
+persil:Herbe aromatique très courante
+pistache:Petite graine verte
+poêle:Ustensile plat pour frire
+poire:Fruit juteux en forme de goutte
+poireau:Légume long au goût doux d'oignon
+poivre:Épice piquante en grains
+poivron:Légume creux rouge, vert ou jaune
+pomme:Fruit rond du pommier
+potage:Soupe épaisse
+potiron:Grosse courge orangée
+poulet:Volaille très consommée
+prune:Petit fruit à noyau
+pruneau:Prune séchée
+purée:Légumes écrasés
+quiche:Tarte salée aux œufs et à la crème
+radis:Petite racine rouge piquante
+raisin:Fruit de la vigne en grappes
+ratatouille:Plat provençal de légumes mijotés
+recette:Instructions pour préparer un plat
+réglisse:Racine au goût sucré et anisé
+riz:Céréale cultivée dans l'eau
+rôti:Viande cuite au four
+safran:Épice précieuse jaune orangé
+salade:Plat de légumes crus assaisonnés
+sandwich:Pain garni
+sardine:Petit poisson souvent en conserve
+sauce:Accompagnement liquide d'un plat
+saucisse:Viande hachée dans un boyau
+saucisson:Charcuterie sèche à trancher
+semoule:Blé finement moulu
+sirop:Liquide très sucré
+sorbet:Glace sans lait à base de fruits
+soupe:Plat liquide chaud
+spaghetti:Pâtes longues et fines
+steak:Tranche de viande grillée
+sucre:Substance au goût doux
+tagine:Plat mijoté du Maghreb
+tarte:Pâtisserie à fond de pâte garnie
+thym:Herbe aromatique de Provence
+tiramisu:Dessert italien au café et au mascarpone
+tomate:Fruit rouge cuisiné comme un légume
+tartine:Tranche de pain garnie
+vanille:Gousse parfumée utilisée en pâtisserie
+vinaigre:Liquide acide pour assaisonner
+vinaigrette:Sauce à base d'huile et de vinaigre
+yaourt:Lait fermenté
+ragoût:Viande et légumes mijotés en sauce
+pot-au-feu:Plat de bœuf bouilli aux légumes
+attiéké:Semoule de manioc fermenté
+alloco:Banane plantain frite
+manioc:Racine tropicale riche en amidon
+igname:Gros tubercule tropical
+plantain:Banane à cuire
+arachide:Plante dont on mange les graines, la cacahuète
+couteau:Ustensile à lame pour couper
+assiette:Pièce de vaisselle où l'on sert les aliments
+saladier:Grand bol pour servir la salade
+passoire:Ustensile percé pour égoutter
+fouet:Ustensile pour battre et mélanger
+rouleau:Cylindre pour étaler la pâte
+tablier:Vêtement qui protège pendant la cuisine
+cocotte:Marmite épaisse à couvercle
+marmite:Grand récipient de cuisson
+spatule:Ustensile plat pour retourner ou étaler
+grille-pain:Appareil pour griller le pain
+mixeur:Appareil pour mixer les aliments
+four:Appareil fermé pour cuire au chaud
+cuisinière:Appareil de cuisson avec plaques et four
+théière:Récipient pour préparer le thé
+cafetière:Appareil pour préparer le café
+tasse:Petit récipient pour boire
+verre:Récipient transparent pour boire
+carafe:Récipient pour servir l'eau
+nappe:Linge qui couvre la table
+serviette:Linge pour s'essuyer la bouche
+épice:Substance aromatique pour relever les plats
+cannelloni:Gros tube de pâte farci
+raviolis:Petits carrés de pâte farcis
+risotto:Riz crémeux à l'italienne
+paella:Plat espagnol de riz safrané
+gaspacho:Soupe froide de tomates
+tortilla:Omelette espagnole aux pommes de terre
+hamburger:Sandwich rond garni d'un steak haché
+pizza:Pâte garnie cuite au four
+croque-monsieur:Sandwich grillé au jambon et fromage
+camomille:Plante dont on fait une infusion
+infusion:Boisson de plantes trempées dans l'eau chaude
+tisane:Infusion de plantes
+chocolatine:Autre nom du pain au chocolat
+viennoiserie:Pâtisserie du matin comme le croissant
+pâtisserie:Gâteau ou art de faire des gâteaux
+boulangerie:Magasin où l'on fait le pain
+charcuterie:Produits à base de porc
+fromagerie:Magasin de fromages
+confiserie:Fabrication ou magasin de sucreries
+crudités:Légumes servis crus
+apéritif:Boisson servie avant le repas
+déjeuner:Repas de midi
+dîner:Repas du soir
+goûter:Petit repas de l'après-midi
+festin:Repas abondant et joyeux
+pique-nique:Repas pris en plein air
+gourmand:Qui aime manger de bonnes choses
+saveur:Goût d'un aliment
+amertume:Goût amer
+fondant:Gâteau au chocolat moelleux
+mousse:Dessert léger et aéré
+profiterole:Petit chou fourré servi avec du chocolat chaud
+millefeuille:Pâtisserie en couches feuilletées
+brownie:Gâteau au chocolat dense
+muffin:Petit gâteau moelleux en forme de champignon
+pancake:Petite crêpe épaisse
+caviar:Œufs d'esturgeon
+foie:Organe utilisé en cuisine, comme le foie gras
+gigot:Cuisse d'agneau rôtie
+côtelette:Petite côte de viande
+filet:Morceau de viande ou de poisson sans os
+volaille:Oiseau de basse-cour consommé
+merguez:Saucisse épicée
+chorizo:Saucisson épicé espagnol
+mozzarella:Fromage italien frais
+parmesan:Fromage italien à pâte dure
+gruyère:Fromage à pâte cuite
+roquefort:Fromage à moisissures bleues
+chèvre:Fromage de lait de chèvre
+crème:Partie grasse du lait
+lait:Liquide blanc nourrissant produit par les mammifères
+œuf:Aliment pondu par la poule
+huile:Corps gras liquide
+sel:Assaisonnement cristallin
+levure:Ferment qui fait lever la pâte
+pain:Aliment de farine cuit au four
+gâteau:Pâtisserie sucrée
+quinoa:Graine andine très nutritive
+avoine:Céréale des flocons du petit-déjeuner
+maïs:Céréale aux grains jaunes
+blé:Céréale dont on fait la farine
+seigle:Céréale au pain sombre
+orge:Céréale utilisée pour la bière
+pois:Petite graine verte en cosse
+chou:Légume aux feuilles serrées
+chou-fleur:Chou blanc en bouquets
+patate:Pomme de terre dans le langage courant
+cresson:Plante aquatique piquante
+roquette:Salade au goût poivré
+mâche:Petite salade aux feuilles rondes
+cerfeuil:Herbe aromatique délicate
+coriandre:Herbe aromatique très parfumée
+muscade:Noix aromatique râpée
+paprika:Piment rouge en poudre
+curcuma:Épice jaune
+piment:Fruit très piquant
+cornet:Biscuit en cône pour la glace
+smoothie:Boisson mixée de fruits
+citronnade:Boisson au citron
+grenadine:Sirop rouge sucré
+cidre:Boisson pétillante à base de pommes

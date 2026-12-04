@@ -1,0 +1,221 @@
+aiguille:Fine tige pointue pour coudre
+allumette:Petite tige qui s'enflamme par frottement
+ampoule:Globe de verre qui éclaire
+aspirateur:Appareil qui aspire la poussière
+balai:Ustensile pour balayer
+ballon:Sphère gonflée pour jouer
+bague:Anneau porté au doigt
+baignoire:Grande cuve pour prendre un bain
+balance:Instrument pour peser
+bouteille:Récipient à goulot étroit
+boussole:Instrument qui indique le nord
+bracelet:Bijou porté au poignet
+briquet:Petit appareil qui produit une flamme
+brosse:Ustensile à poils pour nettoyer ou coiffer
+bureau:Table de travail
+cadenas:Serrure mobile à anse
+cadre:Bordure d'un tableau
+cahier:Feuilles reliées pour écrire
+calculatrice:Machine à calculer
+canapé:Siège long et confortable
+carton:Boîte en papier épais
+casque:Coiffure rigide qui protège la tête
+casquette:Coiffure à visière
+ceinture:Bande qui tient le pantalon
+chaise:Siège à dossier
+chandelle:Bougie de suif
+chapeau:Coiffure à bords
+chaussette:Vêtement qui couvre le pied
+chaussure:Ce que l'on porte aux pieds
+ciseaux:Instrument à deux lames pour couper
+clavier:Ensemble de touches
+clé:Objet qui ouvre une serrure
+cloche:Instrument qui sonne
+collier:Bijou porté autour du cou
+coffre:Grande caisse qui ferme à clé
+coussin:Petit sac rembourré pour s'appuyer
+couverture:Pièce de tissu chaude pour le lit
+crayon:Bâtonnet de bois pour écrire ou dessiner
+cuvette:Récipient creux
+dentifrice:Pâte pour se brosser les dents
+drapeau:Morceau d'étoffe aux couleurs d'un pays
+échelle:Objet à barreaux pour monter
+écharpe:Bande d'étoffe portée autour du cou
+éventail:Objet qu'on agite pour s'éventer
+enveloppe:Pochette de papier pour une lettre
+éponge:Objet poreux pour nettoyer
+escabeau:Petite échelle pliante
+étagère:Planche fixée au mur pour ranger
+fauteuil:Siège à bras
+fenêtre:Ouverture vitrée dans un mur
+fil:Brin fin et souple
+flacon:Petite bouteille
+gant:Vêtement qui couvre la main
+gomme:Objet pour effacer
+guirlande:Décoration en chaîne
+hamac:Lit suspendu en toile
+horloge:Grand appareil qui donne l'heure
+interrupteur:Bouton qui allume ou éteint
+jouet:Objet pour jouer
+jumelles:Instrument d'optique pour voir loin
+lampe:Appareil qui éclaire
+lanterne:Lampe portative protégée
+lit:Meuble pour dormir
+livre:Ensemble de pages reliées
+loupe:Lentille qui grossit
+lunettes:Verres qui corrigent la vue
+machine:Appareil qui effectue un travail
+manteau:Vêtement chaud porté dehors
+marteau:Outil pour enfoncer les clous
+matelas:Partie souple du lit
+miroir:Surface qui reflète l'image
+montre:Petite horloge portée au poignet
+moquette:Revêtement de sol en tissu
+mouchoir:Petit carré pour se moucher
+oreiller:Coussin pour la tête
+parapluie:Objet qui protège de la pluie
+peigne:Objet à dents pour coiffer
+pelle:Outil pour creuser
+pinceau:Outil à poils pour peindre
+placard:Armoire encastrée
+porte:Ouverture qui permet d'entrer
+portefeuille:Étui pour l'argent et les papiers
+pot:Récipient
+poubelle:Récipient pour les déchets
+punaise:Petit clou à tête plate
+radiateur:Appareil de chauffage
+râteau:Outil à dents pour le jardin
+réfrigérateur:Appareil qui garde les aliments au froid
+règle:Instrument droit pour tracer des lignes
+réveil:Horloge qui sonne pour réveiller
+rideau:Tissu devant une fenêtre
+robinet:Dispositif qui laisse couler l'eau
+sac:Contenant souple à poignées
+savon:Produit pour se laver
+scie:Outil à lame dentée pour couper
+seau:Récipient à anse
+serrure:Mécanisme de fermeture à clé
+sifflet:Petit instrument qui siffle
+stylo:Instrument pour écrire à l'encre
+table:Meuble à plateau
+tableau:Peinture encadrée
+tabouret:Siège sans dossier
+tapis:Pièce de tissu posée sur le sol
+téléphone:Appareil pour parler à distance
+télévision:Appareil qui reçoit des images
+thermomètre:Instrument qui mesure la température
+tiroir:Compartiment coulissant d'un meuble
+tondeuse:Machine pour couper l'herbe
+tournevis:Outil pour visser
+trousse:Étui pour ranger les crayons
+valise:Bagage rigide à poignée
+vase:Récipient pour les fleurs
+ventilateur:Appareil qui brasse l'air
+vis:Tige filetée qui s'enfonce en tournant
+volet:Panneau qui ferme une fenêtre
+agrafeuse:Appareil qui assemble avec des agrafes
+aimant:Objet qui attire le fer
+ardoise:Petite plaque pour écrire à la craie
+armoire:Grand meuble de rangement
+arrosoir:Récipient pour arroser
+assiette:Pièce de vaisselle plate
+babiole:Petit objet sans grande valeur
+baladeur:Petit appareil de musique portable
+banc:Siège long pour plusieurs personnes
+bougie:Cylindre de cire avec une mèche
+boîte:Contenant à couvercle
+bouchon:Objet qui ferme une bouteille
+bouilloire:Appareil pour chauffer l'eau
+bouton:Petit objet qui ferme un vêtement
+cafetière:Appareil pour faire le café
+calendrier:Tableau des jours de l'année
+caméra:Appareil qui filme
+cartable:Sac d'écolier
+casserole:Récipient de cuisson à manche
+cendrier:Récipient pour les cendres
+chargeur:Appareil qui recharge une batterie
+chiffon:Morceau de tissu pour essuyer
+classeur:Chemise pour ranger des feuilles
+commode:Meuble à tiroirs
+compas:Instrument pour tracer des cercles
+coquetier:Petit support pour un œuf
+corde:Assemblage de fils tressés
+cravate:Bande d'étoffe nouée au cou
+crochet:Pièce recourbée pour suspendre
+dé:Petit cube à points pour jouer
+écouteurs:Petits haut-parleurs pour les oreilles
+écran:Surface qui affiche des images
+entonnoir:Objet conique pour verser
+épingle:Petite tige pointue à tête
+étui:Boîte qui protège un objet
+évier:Bassin de cuisine
+fer:Appareil pour repasser le linge
+ficelle:Corde très mince
+filet:Réseau de mailles
+fourchette:Ustensile à dents
+gobelet:Petit récipient pour boire
+gourde:Bouteille de voyage
+hache:Outil à lame pour fendre le bois
+haut-parleur:Appareil qui diffuse le son
+imprimante:Appareil qui imprime
+jupe:Vêtement qui couvre le bas du corps
+lacet:Cordon pour attacher les chaussures
+lampadaire:Grande lampe sur pied
+lessive:Produit pour laver le linge
+lustre:Grand luminaire suspendu
+mallette:Petite valise
+masque:Objet qui couvre le visage
+mètre:Ruban gradué pour mesurer
+micro:Appareil qui capte le son
+mixeur:Appareil pour mixer
+napperon:Petit linge décoratif
+ordinateur:Machine qui traite l'information
+paillasson:Tapis devant la porte
+panier:Contenant tressé à anse
+pantoufle:Chaussure d'intérieur
+paravent:Panneau pliant qui isole
+parfum:Liquide qui sent bon
+passoire:Ustensile percé pour égoutter
+pendule:Horloge à balancier
+perceuse:Machine pour percer
+pince:Outil pour saisir
+plateau:Support plat pour porter
+poignée:Partie qu'on tient en main
+portemanteau:Support pour suspendre les vêtements
+pyjama:Vêtement de nuit
+rasoir:Instrument pour se raser
+sablier:Instrument qui mesure le temps avec du sable
+sacoche:Sac porté en bandoulière
+serviette:Linge pour s'essuyer
+sonnette:Petite cloche ou bouton qui sonne
+tablette:Petit ordinateur à écran tactile
+tasse:Petit récipient pour boire
+télécommande:Boîtier pour commander à distance
+tenaille:Outil pour arracher les clous
+théière:Récipient pour faire le thé
+tirelire:Boîte pour mettre des pièces
+torchon:Linge pour essuyer la vaisselle
+trombone:Petite attache de bureau en fil de fer
+tuyau:Tube pour faire passer un liquide
+vaisselle:Ensemble des plats et assiettes
+ventouse:Objet qui adhère par aspiration
+verrou:Barre qui ferme une porte
+voilage:Rideau léger
+cintre:Support pour suspendre un vêtement
+couette:Couverture garnie de duvet
+drap:Grande pièce de tissu pour le lit
+édredon:Couvre-lit garni de plumes
+poêle:Ustensile pour frire
+chevalet:Support pour peindre
+cerf-volant:Jouet qui vole au bout d'une ficelle
+toupie:Jouet qui tourne sur sa pointe
+poupée:Jouet en forme de personnage
+peluche:Jouet en tissu doux
+billes:Petites boules pour jouer
+marionnette:Poupée qu'on anime
+puzzle:Jeu de pièces à assembler
+domino:Pièce rectangulaire marquée de points
+échiquier:Plateau du jeu d'échecs
+trottinette:Planche à roues avec guidon
+balançoire:Siège suspendu pour se balancer
+toboggan:Pente pour glisser

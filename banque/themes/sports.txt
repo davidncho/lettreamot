@@ -1,0 +1,162 @@
+aviron:Sport de bateau à rames
+athlétisme:Ensemble de sports de course, saut et lancer
+badminton:Sport de raquette avec un volant
+basket:Sport où l'on lance un ballon dans un panier
+baseball:Sport de batte américain
+biathlon:Ski de fond combiné au tir
+boxe:Sport de combat aux poings
+canoë:Embarcation légère propulsée à la pagaie
+cyclisme:Sport pratiqué à vélo
+décathlon:Épreuve de dix disciplines d'athlétisme
+escalade:Sport qui consiste à grimper
+escrime:Sport de combat à l'épée
+football:Sport collectif où l'on joue au pied
+golf:Sport où l'on envoie une balle dans des trous
+gymnastique:Sport d'exercices au sol et aux agrès
+haltérophilie:Sport qui consiste à soulever des poids
+handball:Sport collectif joué à la main
+hockey:Sport collectif joué avec une crosse
+judo:Art martial japonais
+karaté:Art martial de frappe
+kayak:Petit bateau à pagaie double
+lutte:Sport de combat à mains nues
+marathon:Course à pied de 42 kilomètres
+natation:Sport qui consiste à nager
+parachute:Toile qui ralentit la chute
+patinage:Sport de glisse sur patins
+pétanque:Jeu de boules provençal
+plongée:Activité sous l'eau
+rugby:Sport collectif au ballon ovale
+skateboard:Planche à roulettes
+ski:Sport de glisse sur la neige
+snowboard:Surf des neiges
+squash:Sport de raquette contre un mur
+surf:Sport de glisse sur les vagues
+tennis:Sport de raquette sur un court
+triathlon:Natation, vélo et course enchaînés
+volley:Sport où l'on se renvoie un ballon au-dessus d'un filet
+yoga:Discipline de postures et de respiration
+alpinisme:Sport d'ascension des montagnes
+arbitre:Personne qui fait respecter les règles
+athlète:Personne qui pratique un sport
+balle:Petite sphère pour jouer
+but:Cible à atteindre ou point marqué
+champion:Vainqueur d'une compétition
+championnat:Compétition qui désigne un champion
+chronomètre:Montre qui mesure le temps précis
+compétition:Épreuve sportive
+corner:Coup de pied de coin au football
+course:Épreuve de vitesse
+coupe:Trophée ou compétition
+dribble:Action d'avancer en gardant le ballon
+entraîneur:Personne qui prépare les sportifs
+équipe:Groupe de joueurs
+finale:Dernier match d'une compétition
+gardien:Joueur qui défend les buts
+médaille:Récompense en métal
+match:Rencontre sportive
+olympique:Relatif aux Jeux olympiques
+penalty:Tir au but après une faute
+podium:Estrade des vainqueurs
+raquette:Instrument pour frapper la balle
+record:Meilleure performance jamais réalisée
+relais:Course par équipes avec passage de témoin
+sprint:Course courte à pleine vitesse
+stade:Lieu où se déroulent les compétitions
+supporter:Personne qui encourage une équipe
+terrain:Surface de jeu
+tournoi:Compétition à plusieurs rencontres
+trophée:Objet remis au vainqueur
+vestiaire:Pièce où l'on se change
+victoire:Fait de gagner
+défaite:Fait de perdre
+haltère:Barre lestée pour la musculation
+musculation:Exercices pour renforcer les muscles
+équitation:Sport pratiqué à cheval
+voile:Navigation à la voile
+planche:Support de glisse
+patin:Chaussure à lame ou à roulettes
+crosse:Bâton recourbé du hockey
+filet:Réseau qui sépare le terrain
+javelot:Lance que l'on jette le plus loin possible
+disque:Palet lancé en athlétisme
+marteau:Boule lancée au bout d'un câble
+perche:Longue tige pour sauter haut
+haies:Barrières que l'on franchit en courant
+tremplin:Planche qui permet de sauter
+saut:Action de sauter
+plongeon:Saut dans l'eau
+bobsleigh:Traîneau de course sur glace
+luge:Petit traîneau
+slalom:Descente entre des portes
+descente:Épreuve de ski la plus rapide
+motocross:Course de moto tout-terrain
+karting:Course de petites voitures
+rallye:Course automobile sur routes
+formule:Catégorie de voiture de course
+pelote:Sport basque de balle
+cricket:Sport de batte anglais
+curling:Sport de pierres glissées sur la glace
+taekwondo:Art martial coréen
+kungfu:Art martial chinois
+aïkido:Art martial japonais de défense
+capoeira:Art martial brésilien dansé
+parkour:Discipline de déplacement acrobatique en ville
+randonnée:Longue promenade à pied
+jogging:Course à pied lente
+footing:Course à pied d'entraînement
+échauffement:Exercices avant l'effort
+étirement:Exercice d'allongement des muscles
+endurance:Capacité à résister à l'effort
+souplesse:Facilité à plier le corps
+vitesse:Rapidité
+adversaire:Personne contre qui l'on joue
+coéquipier:Membre de la même équipe
+capitaine:Chef d'une équipe
+remplaçant:Joueur qui entre en cours de jeu
+mi-temps:Pause au milieu d'un match
+prolongation:Temps de jeu supplémentaire
+égalité:Score identique
+carton:Sanction montrée par l'arbitre
+hors-jeu:Position interdite d'un attaquant
+smash:Coup puissant frappé vers le bas
+service:Mise en jeu au tennis
+revers:Coup joué du dos de la main
+panier:Cercle où l'on marque au basket
+dunk:Panier marqué en plongeant le ballon
+touchdown:Essai au football américain
+essai:Point marqué au rugby
+mêlée:Phase de jeu groupée au rugby
+peloton:Groupe principal de coureurs cyclistes
+maillot:Vêtement de sport
+crampon:Pointe sous la chaussure de sport
+dossard:Numéro porté par un concurrent
+sifflet:Instrument de l'arbitre
+pagaie:Rame courte sans appui
+gant:Protection de la main
+judoka:Personne qui pratique le judo
+gymnaste:Personne qui pratique la gymnastique
+nageur:Personne qui nage
+cycliste:Personne qui fait du vélo
+skieur:Personne qui fait du ski
+coureur:Personne qui court
+footballeur:Joueur de football
+handballeur:Joueur de handball
+basketteur:Joueur de basket
+tennisman:Joueur de tennis
+surfeur:Personne qui fait du surf
+grimpeur:Personne qui fait de l'escalade
+sauteur:Athlète spécialiste du saut
+lanceur:Athlète qui lance
+jongleur:Artiste qui lance et rattrape des objets
+pétanqueur:Joueur de pétanque
+fléchettes:Jeu où l'on lance de petites flèches sur une cible
+billard:Jeu de boules poussées avec une queue
+bowling:Jeu de quilles
+quilles:Pièces à renverser avec une boule
+échecs:Jeu de stratégie sur un plateau
+dames:Jeu de pions sur un damier
+frisbee:Disque que l'on se lance
+ultimate:Sport d'équipe avec un disque
+triplé:Trois victoires ou buts d'affilée
+podium:Marche des trois premiers

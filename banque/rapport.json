@@ -1,0 +1,1705 @@
+{
+ "mots_utilisables": 2660,
+ "objectif": 10000,
+ "restant": 7340,
+ "par_theme": {
+  "Animaux": 395,
+  "Cuisine": 368,
+  "Nature": 284,
+  "Métiers": 269,
+  "Objets": 332,
+  "Sports": 133,
+  "Arts": 153,
+  "Sciences": 291,
+  "Transports": 128,
+  "Vie quotidienne": 307
+ },
+ "par_difficulte": {
+  "facile": 1135,
+  "moyen": 1220,
+  "difficile": 305
+ },
+ "rejets": 336,
+ "detail_rejets": [
+  {
+   "theme": "animaux",
+   "mot": "chauve-souris",
+   "raison": "pas un seul bloc de lettres"
+  },
+  {
+   "theme": "animaux",
+   "mot": "coq",
+   "raison": "3 lettres (4 à 14 attendues)"
+  },
+  {
+   "theme": "animaux",
+   "mot": "mille-pattes",
+   "raison": "pas un seul bloc de lettres"
+  },
+  {
+   "theme": "animaux",
+   "mot": "orang-outan",
+   "raison": "pas un seul bloc de lettres"
+  },
+  {
+   "theme": "animaux",
+   "mot": "porc-épic",
+   "raison": "pas un seul bloc de lettres"
+  },
+  {
+   "theme": "animaux",
+   "mot": "rouge-gorge",
+   "raison": "pas un seul bloc de lettres"
+  },
+  {
+   "theme": "animaux",
+   "mot": "ver",
+   "raison": "3 lettres (4 à 14 attendues)"
+  },
+  {
+   "theme": "animaux",
+   "mot": "antilope",
+   "raison": "doublon de « antilope »"
+  },
+  {
+   "theme": "animaux",
+   "mot": "canneton",
+   "raison": "refusé par le dictionnaire (orthographe, nom propre ou pluriel)"
+  },
+  {
+   "theme": "animaux",
+   "mot": "raton-laveur",
+   "raison": "pas un seul bloc de lettres"
+  },
+  {
+   "theme": "animaux",
+   "mot": "âne",
+   "raison": "3 lettres (4 à 14 attendues)"
+  },
+  {
+   "theme": "animaux",
+   "mot": "belouga",
+   "raison": "refusé par le dictionnaire (orthographe, nom propre ou pluriel)"
+  },
+  {
+   "theme": "animaux",
+   "mot": "papillon",
+   "raison": "doublon de « papillon »"
+  },
+  {
+   "theme": "animaux",
+   "mot": "vipère",
+   "raison": "doublon de « vipère »"
+  },
+  {
+   "theme": "animaux",
+   "mot": "étourneau",
+   "raison": "doublon de « étourneau »"
+  },
+  {
+   "theme": "animaux",
+   "mot": "guépard",
+   "raison": "doublon de « guépard »"
+  },
+  {
+   "theme": "animaux",
+   "mot": "bichon",
+   "raison": "doublon de « bichon »"
+  },
+  {
+   "theme": "animaux",
+   "mot": "canari",
+   "raison": "doublon de « canari »"
+  },
+  {
+   "theme": "animaux",
+   "mot": "chardonneret",
+   "raison": "doublon de « chardonneret »"
+  },
+  {
+   "theme": "animaux",
+   "mot": "chouca",
+   "raison": "refusé par le dictionnaire (orthographe, nom propre ou pluriel)"
+  },
+  {
+   "theme": "animaux",
+   "mot": "crapaud",
+   "raison": "doublon de « crapaud »"
+  },
+  {
+   "theme": "animaux",
+   "mot": "faucon",
+   "raison": "doublon de « faucon »"
+  },
+  {
+   "theme": "animaux",
+   "mot": "fourmilier",
+   "raison": "doublon de « fourmilier »"
+  },
+  {
+   "theme": "animaux",
+   "mot": "gazelle",
+   "raison": "doublon de « gazelle »"
+  },
+  {
+   "theme": "animaux",
+   "mot": "hareng",
+   "raison": "doublon de « hareng »"
+  },
+  {
+   "theme": "animaux",
+   "mot": "hippocampe",
+   "raison": "doublon de « hippocampe »"
+  },
+  {
+   "theme": "animaux",
+   "mot": "loriot",
+   "raison": "doublon de « loriot »"
+  },
+  {
+   "theme": "animaux",
+   "mot": "oursin",
+   "raison": "doublon de « oursin »"
+  },
+  {
+   "theme": "animaux",
+   "mot": "papillon",
+   "raison": "doublon de « papillon »"
+  },
+  {
+   "theme": "animaux",
+   "mot": "saint-bernard",
+   "raison": "pas un seul bloc de lettres"
+  },
+  {
+   "theme": "animaux",
+   "mot": "sardine",
+   "raison": "doublon de « sardine »"
+  },
+  {
+   "theme": "animaux",
+   "mot": "scarabée",
+   "raison": "doublon de « scarabée »"
+  },
+  {
+   "theme": "animaux",
+   "mot": "sole",
+   "raison": "doublon de « sole »"
+  },
+  {
+   "theme": "animaux",
+   "mot": "tétard",
+   "raison": "refusé par le dictionnaire (orthographe, nom propre ou pluriel)"
+  },
+  {
+   "theme": "animaux",
+   "mot": "tortue",
+   "raison": "doublon de « tortue »"
+  },
+  {
+   "theme": "animaux",
+   "mot": "vipère",
+   "raison": "doublon de « vipère »"
+  },
+  {
+   "theme": "animaux",
+   "mot": "jaguar",
+   "raison": "doublon de « jaguar »"
+  },
+  {
+   "theme": "animaux",
+   "mot": "manul",
+   "raison": "refusé par le dictionnaire (orthographe, nom propre ou pluriel)"
+  },
+  {
+   "theme": "animaux",
+   "mot": "panthère",
+   "raison": "doublon de « panthère »"
+  },
+  {
+   "theme": "animaux",
+   "mot": "crevette",
+   "raison": "doublon de « crevette »"
+  },
+  {
+   "theme": "animaux",
+   "mot": "araignée-de-mer",
+   "raison": "pas un seul bloc de lettres"
+  },
+  {
+   "theme": "animaux",
+   "mot": "nid",
+   "raison": "3 lettres (4 à 14 attendues)"
+  },
+  {
+   "theme": "animaux",
+   "mot": "bec",
+   "raison": "3 lettres (4 à 14 attendues)"
+  },
+  {
+   "theme": "arts",
+   "mot": "chef-d'œuvre",
+   "raison": "ligature œ/æ (pas de touche dédiée)"
+  },
+  {
+   "theme": "arts",
+   "mot": "kora",
+   "raison": "refusé par le dictionnaire (orthographe, nom propre ou pluriel)"
+  },
+  {
+   "theme": "arts",
+   "mot": "bande-dessinée",
+   "raison": "pas un seul bloc de lettres"
+  },
+  {
+   "theme": "arts",
+   "mot": "chœur",
+   "raison": "ligature œ/æ (pas de touche dédiée)"
+  },
+  {
+   "theme": "arts",
+   "mot": "maracas",
+   "raison": "refusé par le dictionnaire (orthographe, nom propre ou pluriel)"
+  },
+  {
+   "theme": "arts",
+   "mot": "coulisses",
+   "raison": "refusé par le dictionnaire (orthographe, nom propre ou pluriel)"
+  },
+  {
+   "theme": "arts",
+   "mot": "applaudissement",
+   "raison": "15 lettres (4 à 14 attendues)"
+  },
+  {
+   "theme": "cuisine",
+   "mot": "ail",
+   "raison": "3 lettres (4 à 14 attendues)"
+  },
+  {
+   "theme": "cuisine",
+   "mot": "dattes",
+   "raison": "refusé par le dictionnaire (orthographe, nom propre ou pluriel)"
+  },
+  {
+   "theme": "cuisine",
+   "mot": "frites",
+   "raison": "refusé par le dictionnaire (orthographe, nom propre ou pluriel)"
+  },
+  {
+   "theme": "cuisine",
+   "mot": "kiwi",
+   "raison": "doublon de « kiwi »"
+  },
+  {
+   "theme": "cuisine",
+   "mot": "lasagnes",
+   "raison": "refusé par le dictionnaire (orthographe, nom propre ou pluriel)"
+  },
+  {
+   "theme": "cuisine",
+   "mot": "pâtes",
+   "raison": "refusé par le dictionnaire (orthographe, nom propre ou pluriel)"
+  },
+  {
+   "theme": "cuisine",
+   "mot": "riz",
+   "raison": "3 lettres (4 à 14 attendues)"
+  },
+  {
+   "theme": "cuisine",
+   "mot": "sardine",
+   "raison": "doublon de « sardine »"
+  },
+  {
+   "theme": "cuisine",
+   "mot": "pot-au-feu",
+   "raison": "pas un seul bloc de lettres"
+  },
+  {
+   "theme": "cuisine",
+   "mot": "grille-pain",
+   "raison": "pas un seul bloc de lettres"
+  },
+  {
+   "theme": "cuisine",
+   "mot": "raviolis",
+   "raison": "refusé par le dictionnaire (orthographe, nom propre ou pluriel)"
+  },
+  {
+   "theme": "cuisine",
+   "mot": "croque-monsieur",
+   "raison": "pas un seul bloc de lettres"
+  },
+  {
+   "theme": "cuisine",
+   "mot": "crudités",
+   "raison": "refusé par le dictionnaire (orthographe, nom propre ou pluriel)"
+  },
+  {
+   "theme": "cuisine",
+   "mot": "pique-nique",
+   "raison": "pas un seul bloc de lettres"
+  },
+  {
+   "theme": "cuisine",
+   "mot": "millefeuille",
+   "raison": "refusé par le dictionnaire (orthographe, nom propre ou pluriel)"
+  },
+  {
+   "theme": "cuisine",
+   "mot": "chèvre",
+   "raison": "doublon de « chèvre »"
+  },
+  {
+   "theme": "cuisine",
+   "mot": "œuf",
+   "raison": "ligature œ/æ (pas de touche dédiée)"
+  },
+  {
+   "theme": "cuisine",
+   "mot": "sel",
+   "raison": "3 lettres (4 à 14 attendues)"
+  },
+  {
+   "theme": "cuisine",
+   "mot": "blé",
+   "raison": "3 lettres (4 à 14 attendues)"
+  },
+  {
+   "theme": "cuisine",
+   "mot": "chou-fleur",
+   "raison": "pas un seul bloc de lettres"
+  },
+  {
+   "theme": "cuisine",
+   "mot": "amuse-bouche",
+   "raison": "pas un seul bloc de lettres"
+  },
+  {
+   "theme": "cuisine",
+   "mot": "banane",
+   "raison": "doublon de « banane »"
+  },
+  {
+   "theme": "cuisine",
+   "mot": "beignet",
+   "raison": "doublon de « beignet »"
+  },
+  {
+   "theme": "cuisine",
+   "mot": "biscuit",
+   "raison": "doublon de « biscuit »"
+  },
+  {
+   "theme": "cuisine",
+   "mot": "blinis",
+   "raison": "refusé par le dictionnaire (orthographe, nom propre ou pluriel)"
+  },
+  {
+   "theme": "cuisine",
+   "mot": "cornet",
+   "raison": "doublon de « cornet »"
+  },
+  {
+   "theme": "cuisine",
+   "mot": "cretons",
+   "raison": "refusé par le dictionnaire (orthographe, nom propre ou pluriel)"
+  },
+  {
+   "theme": "cuisine",
+   "mot": "dessert",
+   "raison": "doublon de « dessert »"
+  },
+  {
+   "theme": "cuisine",
+   "mot": "dinde",
+   "raison": "doublon de « dinde »"
+  },
+  {
+   "theme": "cuisine",
+   "mot": "éclair",
+   "raison": "doublon de « éclair »"
+  },
+  {
+   "theme": "cuisine",
+   "mot": "gaspacho",
+   "raison": "doublon de « gaspacho »"
+  },
+  {
+   "theme": "cuisine",
+   "mot": "goulash",
+   "raison": "refusé par le dictionnaire (orthographe, nom propre ou pluriel)"
+  },
+  {
+   "theme": "cuisine",
+   "mot": "moule",
+   "raison": "doublon de « moule »"
+  },
+  {
+   "theme": "cuisine",
+   "mot": "omelette",
+   "raison": "doublon de « omelette »"
+  },
+  {
+   "theme": "cuisine",
+   "mot": "paprika",
+   "raison": "doublon de « paprika »"
+  },
+  {
+   "theme": "cuisine",
+   "mot": "quatre-quarts",
+   "raison": "pas un seul bloc de lettres"
+  },
+  {
+   "theme": "cuisine",
+   "mot": "scone",
+   "raison": "refusé par le dictionnaire (orthographe, nom propre ou pluriel)"
+  },
+  {
+   "theme": "cuisine",
+   "mot": "tempura",
+   "raison": "refusé par le dictionnaire (orthographe, nom propre ou pluriel)"
+  },
+  {
+   "theme": "cuisine",
+   "mot": "volaille",
+   "raison": "doublon de « volaille »"
+  },
+  {
+   "theme": "cuisine",
+   "mot": "mafé",
+   "raison": "refusé par le dictionnaire (orthographe, nom propre ou pluriel)"
+  },
+  {
+   "theme": "cuisine",
+   "mot": "yassa",
+   "raison": "refusé par le dictionnaire (orthographe, nom propre ou pluriel)"
+  },
+  {
+   "theme": "metiers",
+   "mot": "avocat",
+   "raison": "doublon de « avocat »"
+  },
+  {
+   "theme": "metiers",
+   "mot": "sculpteur",
+   "raison": "doublon de « sculpteur »"
+  },
+  {
+   "theme": "metiers",
+   "mot": "sage-femme",
+   "raison": "pas un seul bloc de lettres"
+  },
+  {
+   "theme": "metiers",
+   "mot": "kinésithérapeute",
+   "raison": "16 lettres (4 à 14 attendues)"
+  },
+  {
+   "theme": "metiers",
+   "mot": "manutentionnaire",
+   "raison": "16 lettres (4 à 14 attendues)"
+  },
+  {
+   "theme": "metiers",
+   "mot": "facteur",
+   "raison": "doublon de « facteur »"
+  },
+  {
+   "theme": "metiers",
+   "mot": "avocat",
+   "raison": "doublon de « avocat »"
+  },
+  {
+   "theme": "metiers",
+   "mot": "bijoutier",
+   "raison": "doublon de « bijoutier »"
+  },
+  {
+   "theme": "metiers",
+   "mot": "caméraman",
+   "raison": "refusé par le dictionnaire (orthographe, nom propre ou pluriel)"
+  },
+  {
+   "theme": "metiers",
+   "mot": "moniteur",
+   "raison": "doublon de « moniteur »"
+  },
+  {
+   "theme": "metiers",
+   "mot": "peintre",
+   "raison": "doublon de « peintre »"
+  },
+  {
+   "theme": "metiers",
+   "mot": "photographe",
+   "raison": "doublon de « photographe »"
+  },
+  {
+   "theme": "nature",
+   "mot": "corail",
+   "raison": "doublon de « corail »"
+  },
+  {
+   "theme": "nature",
+   "mot": "éclair",
+   "raison": "doublon de « éclair »"
+  },
+  {
+   "theme": "nature",
+   "mot": "glacier",
+   "raison": "doublon de « glacier »"
+  },
+  {
+   "theme": "nature",
+   "mot": "île",
+   "raison": "3 lettres (4 à 14 attendues)"
+  },
+  {
+   "theme": "nature",
+   "mot": "mousse",
+   "raison": "doublon de « mousse »"
+  },
+  {
+   "theme": "nature",
+   "mot": "pin",
+   "raison": "3 lettres (4 à 14 attendues)"
+  },
+  {
+   "theme": "nature",
+   "mot": "étoile",
+   "raison": "doublon de « étoile »"
+  },
+  {
+   "theme": "nature",
+   "mot": "arc-en-ciel",
+   "raison": "pas un seul bloc de lettres"
+  },
+  {
+   "theme": "nature",
+   "mot": "gel",
+   "raison": "3 lettres (4 à 14 attendues)"
+  },
+  {
+   "theme": "nature",
+   "mot": "dune",
+   "raison": "doublon de « dune »"
+  },
+  {
+   "theme": "nature",
+   "mot": "col",
+   "raison": "3 lettres (4 à 14 attendues)"
+  },
+  {
+   "theme": "nature",
+   "mot": "grotte",
+   "raison": "doublon de « grotte »"
+  },
+  {
+   "theme": "nature",
+   "mot": "champignon",
+   "raison": "doublon de « champignon »"
+  },
+  {
+   "theme": "nature",
+   "mot": "été",
+   "raison": "3 lettres (4 à 14 attendues)"
+  },
+  {
+   "theme": "nature",
+   "mot": "arc",
+   "raison": "3 lettres (4 à 14 attendues)"
+  },
+  {
+   "theme": "nature",
+   "mot": "paysage",
+   "raison": "doublon de « paysage »"
+  },
+  {
+   "theme": "nature",
+   "mot": "anémone",
+   "raison": "doublon de « anémone »"
+  },
+  {
+   "theme": "nature",
+   "mot": "bourrasque",
+   "raison": "doublon de « bourrasque »"
+  },
+  {
+   "theme": "nature",
+   "mot": "cerisier",
+   "raison": "doublon de « cerisier »"
+  },
+  {
+   "theme": "nature",
+   "mot": "édelweiss",
+   "raison": "refusé par le dictionnaire (orthographe, nom propre ou pluriel)"
+  },
+  {
+   "theme": "nature",
+   "mot": "gui",
+   "raison": "3 lettres (4 à 14 attendues)"
+  },
+  {
+   "theme": "nature",
+   "mot": "lac",
+   "raison": "3 lettres (4 à 14 attendues)"
+  },
+  {
+   "theme": "nature",
+   "mot": "lagon",
+   "raison": "doublon de « lagon »"
+  },
+  {
+   "theme": "nature",
+   "mot": "pic",
+   "raison": "3 lettres (4 à 14 attendues)"
+  },
+  {
+   "theme": "nature",
+   "mot": "plateau",
+   "raison": "doublon de « plateau »"
+  },
+  {
+   "theme": "nature",
+   "mot": "sous-bois",
+   "raison": "pas un seul bloc de lettres"
+  },
+  {
+   "theme": "nature",
+   "mot": "banquise",
+   "raison": "doublon de « banquise »"
+  },
+  {
+   "theme": "nature",
+   "mot": "arc-boutant",
+   "raison": "pas un seul bloc de lettres"
+  },
+  {
+   "theme": "nature",
+   "mot": "aurore",
+   "raison": "doublon de « aurore »"
+  },
+  {
+   "theme": "objets",
+   "mot": "canapé",
+   "raison": "doublon de « canapé »"
+  },
+  {
+   "theme": "objets",
+   "mot": "ciseaux",
+   "raison": "refusé par le dictionnaire (orthographe, nom propre ou pluriel)"
+  },
+  {
+   "theme": "objets",
+   "mot": "clé",
+   "raison": "3 lettres (4 à 14 attendues)"
+  },
+  {
+   "theme": "objets",
+   "mot": "éponge",
+   "raison": "doublon de « éponge »"
+  },
+  {
+   "theme": "objets",
+   "mot": "fil",
+   "raison": "3 lettres (4 à 14 attendues)"
+  },
+  {
+   "theme": "objets",
+   "mot": "jumelles",
+   "raison": "refusé par le dictionnaire (orthographe, nom propre ou pluriel)"
+  },
+  {
+   "theme": "objets",
+   "mot": "lit",
+   "raison": "3 lettres (4 à 14 attendues)"
+  },
+  {
+   "theme": "objets",
+   "mot": "lunettes",
+   "raison": "refusé par le dictionnaire (orthographe, nom propre ou pluriel)"
+  },
+  {
+   "theme": "objets",
+   "mot": "pinceau",
+   "raison": "doublon de « pinceau »"
+  },
+  {
+   "theme": "objets",
+   "mot": "pot",
+   "raison": "3 lettres (4 à 14 attendues)"
+  },
+  {
+   "theme": "objets",
+   "mot": "rideau",
+   "raison": "doublon de « rideau »"
+  },
+  {
+   "theme": "objets",
+   "mot": "sac",
+   "raison": "3 lettres (4 à 14 attendues)"
+  },
+  {
+   "theme": "objets",
+   "mot": "tableau",
+   "raison": "doublon de « tableau »"
+  },
+  {
+   "theme": "objets",
+   "mot": "vis",
+   "raison": "3 lettres (4 à 14 attendues)"
+  },
+  {
+   "theme": "objets",
+   "mot": "assiette",
+   "raison": "doublon de « assiette »"
+  },
+  {
+   "theme": "objets",
+   "mot": "cafetière",
+   "raison": "doublon de « cafetière »"
+  },
+  {
+   "theme": "objets",
+   "mot": "casserole",
+   "raison": "doublon de « casserole »"
+  },
+  {
+   "theme": "objets",
+   "mot": "dé",
+   "raison": "2 lettres (4 à 14 attendues)"
+  },
+  {
+   "theme": "objets",
+   "mot": "écouteurs",
+   "raison": "refusé par le dictionnaire (orthographe, nom propre ou pluriel)"
+  },
+  {
+   "theme": "objets",
+   "mot": "fer",
+   "raison": "3 lettres (4 à 14 attendues)"
+  },
+  {
+   "theme": "objets",
+   "mot": "filet",
+   "raison": "doublon de « filet »"
+  },
+  {
+   "theme": "objets",
+   "mot": "fourchette",
+   "raison": "doublon de « fourchette »"
+  },
+  {
+   "theme": "objets",
+   "mot": "haut-parleur",
+   "raison": "pas un seul bloc de lettres"
+  },
+  {
+   "theme": "objets",
+   "mot": "mixeur",
+   "raison": "doublon de « mixeur »"
+  },
+  {
+   "theme": "objets",
+   "mot": "passoire",
+   "raison": "doublon de « passoire »"
+  },
+  {
+   "theme": "objets",
+   "mot": "plateau",
+   "raison": "doublon de « plateau »"
+  },
+  {
+   "theme": "objets",
+   "mot": "serviette",
+   "raison": "doublon de « serviette »"
+  },
+  {
+   "theme": "objets",
+   "mot": "tasse",
+   "raison": "doublon de « tasse »"
+  },
+  {
+   "theme": "objets",
+   "mot": "théière",
+   "raison": "doublon de « théière »"
+  },
+  {
+   "theme": "objets",
+   "mot": "trombone",
+   "raison": "doublon de « trombone »"
+  },
+  {
+   "theme": "objets",
+   "mot": "poêle",
+   "raison": "doublon de « poêle »"
+  },
+  {
+   "theme": "objets",
+   "mot": "cerf-volant",
+   "raison": "pas un seul bloc de lettres"
+  },
+  {
+   "theme": "objets",
+   "mot": "billes",
+   "raison": "refusé par le dictionnaire (orthographe, nom propre ou pluriel)"
+  },
+  {
+   "theme": "objets",
+   "mot": "abat-jour",
+   "raison": "pas un seul bloc de lettres"
+  },
+  {
+   "theme": "objets",
+   "mot": "antenne",
+   "raison": "doublon de « antenne »"
+  },
+  {
+   "theme": "objets",
+   "mot": "aquarium",
+   "raison": "doublon de « aquarium »"
+  },
+  {
+   "theme": "objets",
+   "mot": "bureau",
+   "raison": "doublon de « bureau »"
+  },
+  {
+   "theme": "objets",
+   "mot": "cafetière",
+   "raison": "doublon de « cafetière »"
+  },
+  {
+   "theme": "objets",
+   "mot": "coquetier",
+   "raison": "doublon de « coquetier »"
+  },
+  {
+   "theme": "objets",
+   "mot": "crayon",
+   "raison": "doublon de « crayon »"
+  },
+  {
+   "theme": "objets",
+   "mot": "crochet",
+   "raison": "doublon de « crochet »"
+  },
+  {
+   "theme": "objets",
+   "mot": "fauteuil",
+   "raison": "doublon de « fauteuil »"
+  },
+  {
+   "theme": "objets",
+   "mot": "flûte",
+   "raison": "doublon de « flûte »"
+  },
+  {
+   "theme": "objets",
+   "mot": "gobelet",
+   "raison": "doublon de « gobelet »"
+  },
+  {
+   "theme": "objets",
+   "mot": "horloge",
+   "raison": "doublon de « horloge »"
+  },
+  {
+   "theme": "objets",
+   "mot": "nappe",
+   "raison": "doublon de « nappe »"
+  },
+  {
+   "theme": "objets",
+   "mot": "passoire",
+   "raison": "doublon de « passoire »"
+  },
+  {
+   "theme": "objets",
+   "mot": "pinces",
+   "raison": "refusé par le dictionnaire (orthographe, nom propre ou pluriel)"
+  },
+  {
+   "theme": "objets",
+   "mot": "porte-clés",
+   "raison": "pas un seul bloc de lettres"
+  },
+  {
+   "theme": "objets",
+   "mot": "rasoir",
+   "raison": "doublon de « rasoir »"
+  },
+  {
+   "theme": "objets",
+   "mot": "réveille-matin",
+   "raison": "pas un seul bloc de lettres"
+  },
+  {
+   "theme": "objets",
+   "mot": "rouleau",
+   "raison": "doublon de « rouleau »"
+  },
+  {
+   "theme": "objets",
+   "mot": "sablier",
+   "raison": "doublon de « sablier »"
+  },
+  {
+   "theme": "objets",
+   "mot": "vélux",
+   "raison": "refusé par le dictionnaire (orthographe, nom propre ou pluriel)"
+  },
+  {
+   "theme": "objets",
+   "mot": "zip",
+   "raison": "3 lettres (4 à 14 attendues)"
+  },
+  {
+   "theme": "objets",
+   "mot": "costume",
+   "raison": "doublon de « costume »"
+  },
+  {
+   "theme": "objets",
+   "mot": "cravate",
+   "raison": "doublon de « cravate »"
+  },
+  {
+   "theme": "objets",
+   "mot": "tee-shirt",
+   "raison": "pas un seul bloc de lettres"
+  },
+  {
+   "theme": "objets",
+   "mot": "chausson",
+   "raison": "doublon de « chausson »"
+  },
+  {
+   "theme": "objets",
+   "mot": "casquette",
+   "raison": "doublon de « casquette »"
+  },
+  {
+   "theme": "objets",
+   "mot": "montre",
+   "raison": "doublon de « montre »"
+  },
+  {
+   "theme": "quotidien",
+   "mot": "boulangerie",
+   "raison": "doublon de « boulangerie »"
+  },
+  {
+   "theme": "quotidien",
+   "mot": "calendrier",
+   "raison": "doublon de « calendrier »"
+  },
+  {
+   "theme": "quotidien",
+   "mot": "cinéma",
+   "raison": "doublon de « cinéma »"
+  },
+  {
+   "theme": "quotidien",
+   "mot": "jardin",
+   "raison": "doublon de « jardin »"
+  },
+  {
+   "theme": "quotidien",
+   "mot": "lessive",
+   "raison": "doublon de « lessive »"
+  },
+  {
+   "theme": "quotidien",
+   "mot": "rendez-vous",
+   "raison": "pas un seul bloc de lettres"
+  },
+  {
+   "theme": "quotidien",
+   "mot": "réveil",
+   "raison": "doublon de « réveil »"
+  },
+  {
+   "theme": "quotidien",
+   "mot": "téléphone",
+   "raison": "doublon de « téléphone »"
+  },
+  {
+   "theme": "quotidien",
+   "mot": "toilettes",
+   "raison": "refusé par le dictionnaire (orthographe, nom propre ou pluriel)"
+  },
+  {
+   "theme": "quotidien",
+   "mot": "vacances",
+   "raison": "refusé par le dictionnaire (orthographe, nom propre ou pluriel)"
+  },
+  {
+   "theme": "quotidien",
+   "mot": "week-end",
+   "raison": "pas un seul bloc de lettres"
+  },
+  {
+   "theme": "quotidien",
+   "mot": "bibliothèque",
+   "raison": "doublon de « bibliothèque »"
+  },
+  {
+   "theme": "quotidien",
+   "mot": "clé",
+   "raison": "3 lettres (4 à 14 attendues)"
+  },
+  {
+   "theme": "quotidien",
+   "mot": "devoirs",
+   "raison": "refusé par le dictionnaire (orthographe, nom propre ou pluriel)"
+  },
+  {
+   "theme": "quotidien",
+   "mot": "épicerie",
+   "raison": "doublon de « épicerie »"
+  },
+  {
+   "theme": "quotidien",
+   "mot": "facteur",
+   "raison": "doublon de « facteur »"
+  },
+  {
+   "theme": "quotidien",
+   "mot": "fenêtre",
+   "raison": "doublon de « fenêtre »"
+  },
+  {
+   "theme": "quotidien",
+   "mot": "pique-nique",
+   "raison": "pas un seul bloc de lettres"
+  },
+  {
+   "theme": "quotidien",
+   "mot": "recette",
+   "raison": "doublon de « recette »"
+  },
+  {
+   "theme": "quotidien",
+   "mot": "soldes",
+   "raison": "refusé par le dictionnaire (orthographe, nom propre ou pluriel)"
+  },
+  {
+   "theme": "quotidien",
+   "mot": "vaisselle",
+   "raison": "doublon de « vaisselle »"
+  },
+  {
+   "theme": "quotidien",
+   "mot": "anniversaire",
+   "raison": "doublon de « anniversaire »"
+  },
+  {
+   "theme": "quotidien",
+   "mot": "grand-mère",
+   "raison": "pas un seul bloc de lettres"
+  },
+  {
+   "theme": "quotidien",
+   "mot": "vendeur",
+   "raison": "doublon de « vendeur »"
+  },
+  {
+   "theme": "quotidien",
+   "mot": "note",
+   "raison": "doublon de « note »"
+  },
+  {
+   "theme": "quotidien",
+   "mot": "cartable",
+   "raison": "doublon de « cartable »"
+  },
+  {
+   "theme": "quotidien",
+   "mot": "crayon",
+   "raison": "doublon de « crayon »"
+  },
+  {
+   "theme": "quotidien",
+   "mot": "gomme",
+   "raison": "doublon de « gomme »"
+  },
+  {
+   "theme": "quotidien",
+   "mot": "tableau",
+   "raison": "doublon de « tableau »"
+  },
+  {
+   "theme": "quotidien",
+   "mot": "caisse",
+   "raison": "doublon de « caisse »"
+  },
+  {
+   "theme": "quotidien",
+   "mot": "dimanche",
+   "raison": "doublon de « dimanche »"
+  },
+  {
+   "theme": "quotidien",
+   "mot": "goûter",
+   "raison": "doublon de « goûter »"
+  },
+  {
+   "theme": "quotidien",
+   "mot": "naissance",
+   "raison": "doublon de « naissance »"
+  },
+  {
+   "theme": "quotidien",
+   "mot": "pâtisserie",
+   "raison": "doublon de « pâtisserie »"
+  },
+  {
+   "theme": "quotidien",
+   "mot": "pharmacien",
+   "raison": "doublon de « pharmacien »"
+  },
+  {
+   "theme": "quotidien",
+   "mot": "placard",
+   "raison": "doublon de « placard »"
+  },
+  {
+   "theme": "quotidien",
+   "mot": "tondeuse",
+   "raison": "doublon de « tondeuse »"
+  },
+  {
+   "theme": "quotidien",
+   "mot": "dispute",
+   "raison": "doublon de « dispute »"
+  },
+  {
+   "theme": "quotidien",
+   "mot": "nouvelle",
+   "raison": "doublon de « nouvelle »"
+  },
+  {
+   "theme": "quotidien",
+   "mot": "voisinage",
+   "raison": "doublon de « voisinage »"
+  },
+  {
+   "theme": "sciences",
+   "mot": "cœur",
+   "raison": "ligature œ/æ (pas de touche dédiée)"
+  },
+  {
+   "theme": "sciences",
+   "mot": "comète",
+   "raison": "doublon de « comète »"
+  },
+  {
+   "theme": "sciences",
+   "mot": "cristal",
+   "raison": "doublon de « cristal »"
+  },
+  {
+   "theme": "sciences",
+   "mot": "dinosaure",
+   "raison": "doublon de « dinosaure »"
+  },
+  {
+   "theme": "sciences",
+   "mot": "électricité",
+   "raison": "doublon de « électricité »"
+  },
+  {
+   "theme": "sciences",
+   "mot": "mathématiques",
+   "raison": "refusé par le dictionnaire (orthographe, nom propre ou pluriel)"
+  },
+  {
+   "theme": "sciences",
+   "mot": "racine",
+   "raison": "doublon de « racine »"
+  },
+  {
+   "theme": "sciences",
+   "mot": "thermomètre",
+   "raison": "doublon de « thermomètre »"
+  },
+  {
+   "theme": "sciences",
+   "mot": "triangle",
+   "raison": "doublon de « triangle »"
+  },
+  {
+   "theme": "sciences",
+   "mot": "volcan",
+   "raison": "doublon de « volcan »"
+  },
+  {
+   "theme": "sciences",
+   "mot": "aimant",
+   "raison": "doublon de « aimant »"
+  },
+  {
+   "theme": "sciences",
+   "mot": "batterie",
+   "raison": "doublon de « batterie »"
+  },
+  {
+   "theme": "sciences",
+   "mot": "boussole",
+   "raison": "doublon de « boussole »"
+  },
+  {
+   "theme": "sciences",
+   "mot": "climat",
+   "raison": "doublon de « climat »"
+  },
+  {
+   "theme": "sciences",
+   "mot": "lentille",
+   "raison": "doublon de « lentille »"
+  },
+  {
+   "theme": "sciences",
+   "mot": "tonnerre",
+   "raison": "doublon de « tonnerre »"
+  },
+  {
+   "theme": "sciences",
+   "mot": "expérimentation",
+   "raison": "15 lettres (4 à 14 attendues)"
+  },
+  {
+   "theme": "sciences",
+   "mot": "balance",
+   "raison": "doublon de « balance »"
+  },
+  {
+   "theme": "sciences",
+   "mot": "fer",
+   "raison": "3 lettres (4 à 14 attendues)"
+  },
+  {
+   "theme": "sciences",
+   "mot": "conducteur",
+   "raison": "doublon de « conducteur »"
+  },
+  {
+   "theme": "sciences",
+   "mot": "cyclone",
+   "raison": "doublon de « cyclone »"
+  },
+  {
+   "theme": "sciences",
+   "mot": "dioxyde",
+   "raison": "doublon de « dioxyde »"
+  },
+  {
+   "theme": "sciences",
+   "mot": "facteur",
+   "raison": "doublon de « facteur »"
+  },
+  {
+   "theme": "sciences",
+   "mot": "foie",
+   "raison": "doublon de « foie »"
+  },
+  {
+   "theme": "sciences",
+   "mot": "gaz",
+   "raison": "3 lettres (4 à 14 attendues)"
+  },
+  {
+   "theme": "sciences",
+   "mot": "ion",
+   "raison": "3 lettres (4 à 14 attendues)"
+  },
+  {
+   "theme": "sciences",
+   "mot": "ohm",
+   "raison": "3 lettres (4 à 14 attendues)"
+  },
+  {
+   "theme": "sciences",
+   "mot": "pendule",
+   "raison": "doublon de « pendule »"
+  },
+  {
+   "theme": "sciences",
+   "mot": "semi-conducteur",
+   "raison": "pas un seul bloc de lettres"
+  },
+  {
+   "theme": "sports",
+   "mot": "basket",
+   "raison": "doublon de « basket »"
+  },
+  {
+   "theme": "sports",
+   "mot": "ski",
+   "raison": "3 lettres (4 à 14 attendues)"
+  },
+  {
+   "theme": "sports",
+   "mot": "but",
+   "raison": "3 lettres (4 à 14 attendues)"
+  },
+  {
+   "theme": "sports",
+   "mot": "gardien",
+   "raison": "doublon de « gardien »"
+  },
+  {
+   "theme": "sports",
+   "mot": "vestiaire",
+   "raison": "doublon de « vestiaire »"
+  },
+  {
+   "theme": "sports",
+   "mot": "filet",
+   "raison": "doublon de « filet »"
+  },
+  {
+   "theme": "sports",
+   "mot": "marteau",
+   "raison": "doublon de « marteau »"
+  },
+  {
+   "theme": "sports",
+   "mot": "perche",
+   "raison": "doublon de « perche »"
+  },
+  {
+   "theme": "sports",
+   "mot": "haies",
+   "raison": "refusé par le dictionnaire (orthographe, nom propre ou pluriel)"
+  },
+  {
+   "theme": "sports",
+   "mot": "formule",
+   "raison": "doublon de « formule »"
+  },
+  {
+   "theme": "sports",
+   "mot": "pelote",
+   "raison": "doublon de « pelote »"
+  },
+  {
+   "theme": "sports",
+   "mot": "kungfu",
+   "raison": "refusé par le dictionnaire (orthographe, nom propre ou pluriel)"
+  },
+  {
+   "theme": "sports",
+   "mot": "vitesse",
+   "raison": "doublon de « vitesse »"
+  },
+  {
+   "theme": "sports",
+   "mot": "capitaine",
+   "raison": "doublon de « capitaine »"
+  },
+  {
+   "theme": "sports",
+   "mot": "mi-temps",
+   "raison": "pas un seul bloc de lettres"
+  },
+  {
+   "theme": "sports",
+   "mot": "carton",
+   "raison": "doublon de « carton »"
+  },
+  {
+   "theme": "sports",
+   "mot": "hors-jeu",
+   "raison": "pas un seul bloc de lettres"
+  },
+  {
+   "theme": "sports",
+   "mot": "panier",
+   "raison": "doublon de « panier »"
+  },
+  {
+   "theme": "sports",
+   "mot": "dunk",
+   "raison": "refusé par le dictionnaire (orthographe, nom propre ou pluriel)"
+  },
+  {
+   "theme": "sports",
+   "mot": "touchdown",
+   "raison": "refusé par le dictionnaire (orthographe, nom propre ou pluriel)"
+  },
+  {
+   "theme": "sports",
+   "mot": "sifflet",
+   "raison": "doublon de « sifflet »"
+  },
+  {
+   "theme": "sports",
+   "mot": "gant",
+   "raison": "doublon de « gant »"
+  },
+  {
+   "theme": "sports",
+   "mot": "nageur",
+   "raison": "doublon de « nageur »"
+  },
+  {
+   "theme": "sports",
+   "mot": "fléchettes",
+   "raison": "refusé par le dictionnaire (orthographe, nom propre ou pluriel)"
+  },
+  {
+   "theme": "sports",
+   "mot": "quilles",
+   "raison": "refusé par le dictionnaire (orthographe, nom propre ou pluriel)"
+  },
+  {
+   "theme": "sports",
+   "mot": "échecs",
+   "raison": "refusé par le dictionnaire (orthographe, nom propre ou pluriel)"
+  },
+  {
+   "theme": "sports",
+   "mot": "dames",
+   "raison": "refusé par le dictionnaire (orthographe, nom propre ou pluriel)"
+  },
+  {
+   "theme": "sports",
+   "mot": "ultimate",
+   "raison": "refusé par le dictionnaire (orthographe, nom propre ou pluriel)"
+  },
+  {
+   "theme": "sports",
+   "mot": "podium",
+   "raison": "doublon de « podium »"
+  },
+  {
+   "theme": "transports",
+   "mot": "billet",
+   "raison": "doublon de « billet »"
+  },
+  {
+   "theme": "transports",
+   "mot": "ceinture",
+   "raison": "doublon de « ceinture »"
+  },
+  {
+   "theme": "transports",
+   "mot": "chauffeur",
+   "raison": "doublon de « chauffeur »"
+  },
+  {
+   "theme": "transports",
+   "mot": "fusée",
+   "raison": "doublon de « fusée »"
+  },
+  {
+   "theme": "transports",
+   "mot": "kayak",
+   "raison": "doublon de « kayak »"
+  },
+  {
+   "theme": "transports",
+   "mot": "rails",
+   "raison": "refusé par le dictionnaire (orthographe, nom propre ou pluriel)"
+  },
+  {
+   "theme": "transports",
+   "mot": "remorque",
+   "raison": "doublon de « remorque »"
+  },
+  {
+   "theme": "transports",
+   "mot": "sous-marin",
+   "raison": "pas un seul bloc de lettres"
+  },
+  {
+   "theme": "transports",
+   "mot": "téléphérique",
+   "raison": "doublon de « téléphérique »"
+  },
+  {
+   "theme": "transports",
+   "mot": "valise",
+   "raison": "doublon de « valise »"
+  },
+  {
+   "theme": "transports",
+   "mot": "autostop",
+   "raison": "refusé par le dictionnaire (orthographe, nom propre ou pluriel)"
+  },
+  {
+   "theme": "transports",
+   "mot": "bus",
+   "raison": "3 lettres (4 à 14 attendues)"
+  },
+  {
+   "theme": "transports",
+   "mot": "chantier",
+   "raison": "doublon de « chantier »"
+  },
+  {
+   "theme": "transports",
+   "mot": "conducteur",
+   "raison": "doublon de « conducteur »"
+  },
+  {
+   "theme": "transports",
+   "mot": "coffre",
+   "raison": "doublon de « coffre »"
+  },
+  {
+   "theme": "transports",
+   "mot": "feu",
+   "raison": "3 lettres (4 à 14 attendues)"
+  },
+  {
+   "theme": "transports",
+   "mot": "horaire",
+   "raison": "doublon de « horaire »"
+  },
+  {
+   "theme": "transports",
+   "mot": "moteur",
+   "raison": "doublon de « moteur »"
+  },
+  {
+   "theme": "transports",
+   "mot": "paquebot",
+   "raison": "doublon de « paquebot »"
+  },
+  {
+   "theme": "transports",
+   "mot": "parachute",
+   "raison": "doublon de « parachute »"
+  },
+  {
+   "theme": "transports",
+   "mot": "pare-brise",
+   "raison": "pas un seul bloc de lettres"
+  },
+  {
+   "theme": "transports",
+   "mot": "pilote",
+   "raison": "doublon de « pilote »"
+  },
+  {
+   "theme": "transports",
+   "mot": "rond-point",
+   "raison": "pas un seul bloc de lettres"
+  },
+  {
+   "theme": "transports",
+   "mot": "stationnement",
+   "raison": "doublon de « stationnement »"
+  },
+  {
+   "theme": "transports",
+   "mot": "trajet",
+   "raison": "doublon de « trajet »"
+  },
+  {
+   "theme": "transports",
+   "mot": "trottinette",
+   "raison": "doublon de « trottinette »"
+  },
+  {
+   "theme": "transports",
+   "mot": "vitesse",
+   "raison": "doublon de « vitesse »"
+  },
+  {
+   "theme": "transports",
+   "mot": "autoroute",
+   "raison": "doublon de « autoroute »"
+  },
+  {
+   "theme": "transports",
+   "mot": "mât",
+   "raison": "3 lettres (4 à 14 attendues)"
+  },
+  {
+   "theme": "transports",
+   "mot": "voile",
+   "raison": "doublon de « voile »"
+  },
+  {
+   "theme": "transports",
+   "mot": "porte-avions",
+   "raison": "pas un seul bloc de lettres"
+  },
+  {
+   "theme": "transports",
+   "mot": "jet",
+   "raison": "3 lettres (4 à 14 attendues)"
+  },
+  {
+   "theme": "cuisine",
+   "mot": "cuisinière",
+   "raison": "variante de « cuisinier »"
+  },
+  {
+   "theme": "metiers",
+   "mot": "avocate",
+   "raison": "variante de « avocat »"
+  },
+  {
+   "theme": "metiers",
+   "mot": "pêcheuse",
+   "raison": "variante de « pecheur »"
+  },
+  {
+   "theme": "metiers",
+   "mot": "banquière",
+   "raison": "variante de « banquier »"
+  },
+  {
+   "theme": "metiers",
+   "mot": "boulangère",
+   "raison": "variante de « boulanger »"
+  },
+  {
+   "theme": "metiers",
+   "mot": "coiffeuse",
+   "raison": "variante de « coiffeur »"
+  },
+  {
+   "theme": "metiers",
+   "mot": "vendeuse",
+   "raison": "variante de « vendeur »"
+  },
+  {
+   "theme": "metiers",
+   "mot": "infirmière",
+   "raison": "variante de « infirmier »"
+  },
+  {
+   "theme": "metiers",
+   "mot": "fermière",
+   "raison": "variante de « fermier »"
+  },
+  {
+   "theme": "metiers",
+   "mot": "policière",
+   "raison": "variante de « policier »"
+  },
+  {
+   "theme": "metiers",
+   "mot": "serveuse",
+   "raison": "variante de « serveur »"
+  },
+  {
+   "theme": "quotidien",
+   "mot": "voisine",
+   "raison": "variante de « voisin »"
+  },
+  {
+   "theme": "transports",
+   "mot": "portière",
+   "raison": "variante de « portier »"
+  }
+ ]
+}

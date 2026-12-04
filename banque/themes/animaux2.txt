@@ -1,0 +1,172 @@
+aiglon:Petit de l'aigle
+ânon:Petit de l'âne
+babouin:Grand singe d'Afrique au museau allongé
+barracuda:Poisson carnassier des mers chaudes
+basset:Chien de chasse aux pattes courtes
+bergeronnette:Petit oiseau qui hoche la queue
+bichon:Petit chien à poils blancs
+bouledogue:Chien trapu au museau aplati
+bufflonne:Femelle du buffle
+busard:Rapace des plaines
+buse:Rapace commun des campagnes
+cabillaud:Morue fraîche
+cacatoès:Perroquet à huppe
+canari:Serin jaune domestique
+carpeau:Jeune carpe
+casoar:Grand oiseau coureur d'Océanie
+chardonneret:Oiseau chanteur au masque rouge
+chevreau:Petit de la chèvre
+chouca:Petit corbeau des clochers
+cloporte:Petit crustacé terrestre
+colin:Poisson de mer à chair blanche
+cormoran:Oiseau marin plongeur
+crapaud:Amphibien trapu
+dalmatien:Chien blanc à taches noires
+daurade:Poisson de mer apprécié
+doryphore:Insecte ravageur des pommes de terre
+écrevisse:Crustacé d'eau douce
+eider:Canard des mers du Nord au duvet précieux
+épagneul:Chien de chasse aux longues oreilles
+épervier:Petit rapace des bois
+esturgeon:Grand poisson dont les œufs donnent le caviar
+faucon:Rapace rapide
+fourmilier:Mangeur de fourmis à longue langue
+gazelle:Antilope gracieuse
+gerbille:Petit rongeur du désert
+goujon:Petit poisson d'eau douce
+grive:Oiseau au plumage moucheté
+guppy:Petit poisson d'aquarium coloré
+hareng:Poisson des mers froides
+harfang:Grande chouette blanche
+hippocampe:Poisson à tête de cheval
+hulotte:Chouette des bois
+husky:Chien de traîneau aux yeux clairs
+ibis:Échassier au bec courbé
+impala:Antilope d'Afrique
+lapereau:Petit du lapin
+labrador:Grand chien affectueux
+lévrier:Chien très rapide au corps fin
+limande:Poisson plat
+linotte:Petit oiseau chanteur
+loriot:Oiseau jaune vif
+lotte:Poisson de mer à grosse tête
+macareux:Oiseau marin au bec coloré
+mandrill:Singe au visage coloré
+marabout:Grand échassier africain
+marcassin:Petit du sanglier
+martre:Petit carnivore des forêts
+merlan:Poisson de mer à chair fine
+milan:Rapace à queue fourchue
+morue:Poisson des mers froides
+mouflon:Mouton sauvage des montagnes
+mulot:Petit rongeur des champs
+murène:Poisson serpentiforme des rochers
+oison:Petit de l'oie
+orignal:Grand élan d'Amérique du Nord
+oursin:Animal marin à piquants
+pagure:Crustacé qui loge dans une coquille vide
+palombe:Pigeon sauvage
+papillon:Insecte aux ailes colorées
+perruche:Petit perroquet
+pinson:Petit oiseau chanteur
+pipistrelle:Petite chauve-souris
+plancton:Ensemble de minuscules êtres marins
+pouliche:Jeune jument
+poussin:Petit de la poule
+ragondin:Rongeur aquatique
+rainette:Petite grenouille verte
+rascasse:Poisson de roche de Méditerranée
+roitelet:Minuscule oiseau
+rouget:Poisson de mer rouge
+saint-bernard:Grand chien de montagne
+sansonnet:Autre nom de l'étourneau
+sardine:Petit poisson argenté
+scarabée:Insecte à carapace
+serin:Petit oiseau jaune
+silure:Grand poisson-chat d'eau douce
+sole:Poisson plat
+tanche:Poisson d'eau douce
+taon:Grosse mouche piqueuse
+teckel:Chien bas sur pattes
+tétard:Larve de grenouille
+tourteau:Gros crabe comestible
+tortue:Reptile à carapace
+toutou:Chien, dans le langage enfantin
+truie:Femelle du porc
+turbot:Grand poisson plat
+varan:Grand lézard
+veau:Petit de la vache
+vipère:Serpent venimeux
+yack:Bœuf à longs poils de l'Himalaya
+zébu:Bœuf à bosse
+agouti:Rongeur d'Amérique du Sud
+axolotl:Amphibien mexicain
+bonobo:Grand singe proche du chimpanzé
+caracal:Félin aux oreilles pointues
+civette:Petit carnivore au musc
+coati:Mammifère à longue queue annelée
+dingo:Chien sauvage d'Australie
+fennec:Petit renard du désert aux grandes oreilles
+grizzly:Ours brun d'Amérique
+jaguar:Grand félin tacheté
+kiwi:Oiseau de Nouvelle-Zélande qui ne vole pas
+lycaon:Chien sauvage d'Afrique
+mangouste:Petit carnivore chasseur de serpents
+manul:Petit chat sauvage d'Asie
+marsupial:Mammifère dont la femelle porte une poche
+nasique:Singe au grand nez
+oryx:Antilope aux cornes droites
+panthère:Grand félin
+pécari:Cochon sauvage d'Amérique
+serval:Félin africain aux longues pattes
+tamanoir:Grand fourmilier
+tarsier:Petit primate aux yeux énormes
+wombat:Marsupial trapu d'Australie
+zorille:Petit carnivore africain rayé
+chimère:Poisson cartilagineux des grandes profondeurs
+calmar:Mollusque à dix bras
+seiche:Mollusque qui projette de l'encre
+moule:Mollusque à coquille noire
+palourde:Coquillage comestible
+coque:Petit coquillage
+bigorneau:Petit coquillage en spirale
+crevette:Petit crustacé
+araignée-de-mer:Crabe aux longues pattes
+étoile:Animal marin en forme d'étoile, l'étoile de mer
+mollusque:Animal au corps mou
+reptile:Animal à sang froid couvert d'écailles
+amphibien:Animal qui vit dans l'eau et sur terre
+mammifère:Animal qui allaite ses petits
+insecte:Petit animal à six pattes
+oiseau:Animal à plumes et à bec
+rapace:Oiseau carnivore à bec crochu
+rongeur:Mammifère aux incisives qui poussent sans cesse
+félin:Animal de la famille du chat
+herbivore:Animal qui se nourrit de plantes
+carnivore:Animal qui se nourrit de viande
+troupeau:Groupe d'animaux d'élevage
+meute:Groupe de chiens ou de loups
+essaim:Groupe d'abeilles
+nid:Abri construit par les oiseaux
+terrier:Trou creusé par un animal
+tanière:Abri d'une bête sauvage
+ruche:Abri des abeilles
+étable:Bâtiment des vaches
+écurie:Bâtiment des chevaux
+poulailler:Abri des poules
+clapier:Cage à lapins
+aquarium:Bassin vitré pour les poissons
+volière:Grande cage à oiseaux
+plume:Élément qui couvre le corps des oiseaux
+écaille:Petite plaque qui couvre les poissons
+fourrure:Poil épais de certains animaux
+griffe:Ongle pointu d'un animal
+sabot:Ongle dur du cheval
+museau:Partie avant de la tête d'un animal
+crinière:Longs poils du cou du lion ou du cheval
+trompe:Nez allongé de l'éléphant
+défense:Longue dent de l'éléphant
+carapace:Enveloppe dure qui protège
+nageoire:Membre des poissons pour nager
+antenne:Organe des insectes pour toucher
+bec:Bouche cornée des oiseaux

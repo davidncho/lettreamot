@@ -1,0 +1,190 @@
+algèbre:Branche des mathématiques avec des lettres
+astronomie:Science des astres
+atome:Plus petite partie d'un élément chimique
+bactérie:Être vivant microscopique
+biologie:Science du vivant
+calcul:Opération sur des nombres
+carbone:Élément chimique présent dans tout le vivant
+cellule:Unité de base des êtres vivants
+cerveau:Organe de la pensée
+chimie:Science de la matière et de ses réactions
+chromosome:Structure qui porte les gènes
+circuit:Chemin parcouru par le courant électrique
+cœur:Organe qui pompe le sang
+comète:Astre glacé à queue lumineuse
+cristal:Solide aux formes régulières
+cube:Solide à six faces carrées
+diamètre:Droite qui traverse un cercle par son centre
+dinosaure:Reptile géant disparu
+électron:Particule de charge négative
+électricité:Forme d'énergie qui circule dans les fils
+énergie:Capacité à produire un travail
+équation:Égalité avec une inconnue
+expérience:Essai pour vérifier une idée
+fossile:Reste d'un être vivant conservé dans la roche
+fraction:Nombre écrit sous forme de quotient
+galaxie:Immense ensemble d'étoiles
+gène:Élément du code génétique
+géographie:Science de la Terre et des territoires
+géométrie:Science des figures et des formes
+gravité:Force qui attire vers le sol
+hydrogène:Élément chimique le plus léger
+hypothèse:Supposition à vérifier
+laboratoire:Lieu d'expériences scientifiques
+laser:Faisceau de lumière très concentré
+lumière:Ce qui rend les choses visibles
+magnétisme:Propriété des aimants
+mathématiques:Science des nombres et des formes
+matière:Ce qui constitue les objets
+microbe:Organisme microscopique
+microscope:Instrument qui grossit les objets minuscules
+molécule:Assemblage d'atomes
+muscle:Organe qui permet le mouvement
+neurone:Cellule nerveuse
+nombre:Notion qui sert à compter
+noyau:Centre d'un atome ou d'une cellule
+orbite:Trajectoire autour d'un astre
+oxygène:Gaz indispensable à la respiration
+planète:Astre qui tourne autour d'une étoile
+physique:Science de la matière et de l'énergie
+poumon:Organe de la respiration
+pourcentage:Proportion sur cent
+prisme:Solide qui décompose la lumière
+protéine:Molécule essentielle du vivant
+pyramide:Solide à base polygonale et sommet unique
+racine:Nombre qui multiplié par lui-même donne un autre
+robot:Machine automatique
+satellite:Objet qui tourne autour d'une planète
+squelette:Ensemble des os
+système:Ensemble organisé d'éléments
+télescope:Instrument pour observer les astres
+théorème:Proposition démontrée
+thermomètre:Instrument qui mesure la température
+triangle:Figure à trois côtés
+univers:Ensemble de tout ce qui existe
+vaccin:Produit qui protège d'une maladie
+virus:Agent infectieux microscopique
+vitamine:Substance indispensable à la santé
+volcan:Montagne qui projette de la lave
+algorithme:Suite d'instructions pour résoudre un problème
+angle:Ouverture entre deux droites
+aimant:Objet qui attire le fer
+anatomie:Étude de la structure du corps
+antibiotique:Médicament contre les bactéries
+artère:Vaisseau qui transporte le sang du cœur
+astéroïde:Petit corps rocheux de l'espace
+atmosphère:Couche de gaz qui entoure la Terre
+batterie:Réserve d'énergie électrique
+boussole:Instrument qui indique le nord
+calorie:Unité d'énergie
+capteur:Dispositif qui mesure une grandeur
+cercle:Figure ronde
+circonférence:Longueur du tour d'un cercle
+climat:Conditions météorologiques moyennes
+code:Système de signes
+condensation:Passage de la vapeur à l'état liquide
+cosmos:Univers
+cratère:Creux en forme d'entonnoir
+cylindre:Solide à deux bases rondes
+décimal:Nombre à virgule
+degré:Unité de mesure des angles ou des températures
+densité:Rapport de la masse au volume
+diagramme:Représentation graphique de données
+digestion:Transformation des aliments dans le corps
+dioxyde:Composé contenant deux atomes d'oxygène
+division:Opération qui partage
+écologie:Science des relations entre êtres vivants et milieu
+éclipse:Disparition d'un astre caché par un autre
+élément:Substance chimique simple
+embryon:Premier stade d'un être vivant
+engrenage:Ensemble de roues dentées
+érosion:Usure du relief par l'eau et le vent
+espèce:Groupe d'êtres vivants semblables
+estomac:Organe de la digestion
+évaporation:Passage de l'eau à l'état de vapeur
+évolution:Transformation des espèces au cours du temps
+exposant:Petit chiffre qui indique une puissance
+fibre:Filament fin
+formule:Expression écrite d'une règle
+fréquence:Nombre de répétitions par unité de temps
+fusée:Engin propulsé vers l'espace
+génétique:Science de l'hérédité
+globule:Cellule du sang
+graphique:Représentation visuelle de données
+hémisphère:Moitié d'une sphère ou de la Terre
+hexagone:Figure à six côtés
+hormone:Substance chimique produite par le corps
+hypoténuse:Plus grand côté d'un triangle rectangle
+inertie:Résistance d'un corps au mouvement
+infini:Sans limite
+intestin:Long organe de la digestion
+isotope:Variante d'un élément chimique
+kilogramme:Unité de masse
+latitude:Position au nord ou au sud de l'équateur
+lentille:Verre qui fait converger la lumière
+levier:Barre qui aide à soulever
+longitude:Position à l'est ou à l'ouest
+masse:Quantité de matière
+mercure:Métal liquide
+métal:Matériau conducteur et brillant
+météorite:Roche venue de l'espace
+minéral:Substance naturelle non vivante
+moteur:Machine qui produit un mouvement
+multiplication:Opération qui répète une addition
+nébuleuse:Nuage de gaz et de poussières dans l'espace
+neutron:Particule sans charge du noyau
+nutriment:Substance nourrissante
+organe:Partie du corps qui remplit une fonction
+organisme:Être vivant
+parallèle:Lignes qui ne se croisent jamais
+particule:Très petite partie de matière
+périmètre:Longueur du contour d'une figure
+photon:Particule de lumière
+photosynthèse:Fabrication de sucres par les plantes grâce à la lumière
+pile:Générateur électrique portatif
+polygone:Figure à plusieurs côtés
+prédateur:Animal qui chasse d'autres animaux
+pression:Force exercée sur une surface
+probabilité:Chance qu'un événement se produise
+proton:Particule positive du noyau
+quotient:Résultat d'une division
+radar:Appareil qui détecte les objets à distance
+rectangle:Quadrilatère à quatre angles droits
+réaction:Transformation chimique
+respiration:Échange de gaz avec l'air
+rotation:Mouvement autour d'un axe
+salive:Liquide de la bouche
+sang:Liquide rouge qui circule dans le corps
+soustraction:Opération qui retire
+sphère:Boule parfaite
+statistique:Étude des données chiffrées
+symétrie:Correspondance de part et d'autre d'un axe
+tissu:Ensemble de cellules semblables
+tonnerre:Bruit de l'éclair
+trajectoire:Chemin suivi par un objet en mouvement
+vapeur:Eau à l'état de gaz
+veine:Vaisseau qui ramène le sang au cœur
+vertèbre:Os de la colonne vertébrale
+vitesse:Rapport de la distance au temps
+volume:Espace occupé par un objet
+watt:Unité de puissance
+zéro:Nombre nul
+microscopique:Visible seulement au microscope
+expérimentation:Ensemble d'expériences
+observation:Action d'observer attentivement
+mesure:Évaluation d'une grandeur
+balance:Instrument de pesée
+éprouvette:Tube de verre de laboratoire
+pipette:Petit tube pour prélever un liquide
+acide:Substance au goût aigre qui réagit avec les bases
+sodium:Métal qui compose le sel
+calcium:Élément des os et des dents
+potassium:Élément chimique de la banane
+fer:Métal très utilisé
+cuivre:Métal rougeâtre bon conducteur
+aluminium:Métal léger
+plomb:Métal lourd et toxique
+uranium:Métal radioactif
+azote:Gaz principal de l'air
+hélium:Gaz léger des ballons
+néon:Gaz des enseignes lumineuses

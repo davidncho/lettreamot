@@ -1,0 +1,135 @@
+airelle:Petite baie rouge acidulée
+amuse-bouche:Petite bouchée servie à l'apéritif
+andouille:Charcuterie à base de tripes
+anis:Plante au goût de réglisse
+aspic:Plat en gelée
+baba:Gâteau imbibé de rhum
+bagel:Petit pain en anneau
+banane:Fruit jaune
+barbecue:Grillade en plein air
+bavette:Morceau de bœuf
+béchamel:Sauce blanche au lait
+beignet:Pâte frite
+biscuit:Petit gâteau sec
+blinis:Petites crêpes épaisses
+bouchée:Petite quantité qu'on met en bouche
+boudin:Charcuterie en boyau
+bouillabaisse:Soupe de poissons provençale
+bretzel:Biscuit en forme de nœud
+brugnon:Pêche à peau lisse
+cajou:Noix en forme de rein
+canapé:Petite tranche de pain garnie
+cannelé:Petit gâteau bordelais caramélisé
+cappuccino:Café garni de mousse de lait
+carpaccio:Fines tranches de viande crue
+cassis:Petite baie noire
+cerneau:Moitié de noix
+châtaigne:Fruit du châtaignier
+chapelure:Pain sec émietté
+chaudrée:Soupe de poissons
+chausson:Pâte feuilletée fourrée
+chicorée:Plante dont on fait une boisson
+chips:Fines tranches de pomme de terre frites
+citronnelle:Plante au parfum de citron
+clou:Clou de girofle, épice
+cocktail:Mélange de boissons
+compotier:Plat pour servir la compote
+condiment:Substance qui relève le goût
+confit:Viande cuite et conservée dans sa graisse
+consommé:Bouillon de viande clarifié
+coquillette:Petite pâte en forme de coquille
+cornet:Cône de biscuit
+coulis:Sauce de fruits mixés
+courge:Gros légume à écorce dure
+crêperie:Restaurant de crêpes
+cretons:Pâté de porc québécois
+croûton:Petit morceau de pain grillé
+cupcake:Petit gâteau décoré
+dattier:Palmier qui donne les dattes
+daube:Ragoût de bœuf au vin
+dessert:Plat sucré de fin de repas
+dinde:Grosse volaille
+éclair:Pâtisserie fourrée
+émincé:Viande coupée en fines lamelles
+épicerie:Magasin d'alimentation
+espresso:Café serré
+farandole:Assortiment de desserts
+feuilleté:Pâte en fines couches
+flageolet:Petit haricot vert pâle
+fougasse:Pain plat provençal
+friandise:Petite gourmandise sucrée
+fricassée:Ragoût de viande en sauce
+friture:Aliments frits
+gaspacho:Soupe froide
+gélatine:Substance qui fait prendre en gelée
+gelée:Jus de fruits épaissi
+gibier:Animaux chassés que l'on mange
+glaçon:Petit cube de glace
+gnocchi:Petites boulettes de pomme de terre
+goulash:Ragoût hongrois au paprika
+grenade:Fruit aux nombreux grains rouges
+grillade:Viande grillée
+guacamole:Purée d'avocat
+hachis:Viande hachée
+harissa:Purée de piments
+houmous:Purée de pois chiches
+jambonneau:Partie inférieure du jambon
+julienne:Légumes coupés en fins bâtonnets
+ketchup:Sauce sucrée à la tomate
+kumquat:Petit agrume
+lardon:Petit morceau de lard
+légume:Plante potagère
+litchi:Fruit tropical à chair blanche
+macédoine:Mélange de légumes ou de fruits en dés
+mandarine:Petit agrume
+marinade:Liquide où l'on fait macérer
+massepain:Pâte d'amande
+mélasse:Résidu sirupeux du sucre
+mirabelle:Petite prune jaune
+moka:Café fort ou gâteau au café
+morille:Champignon recherché
+moule:Coquillage noir
+mûre:Fruit noir de la ronce
+muesli:Mélange de céréales et de fruits secs
+nectarine:Pêche à peau lisse
+nouille:Pâte alimentaire
+omelette:Œufs battus et cuits
+oseille:Plante au goût acide
+panais:Racine blanche au goût sucré
+papaye:Fruit tropical orangé
+paprika:Piment doux en poudre
+pâtisson:Courge en forme de soucoupe
+picorer:Manger par petites quantités
+pignon:Graine de pin
+piperade:Plat basque aux poivrons
+pistou:Sauce au basilic
+polenta:Semoule de maïs
+porridge:Bouillie de flocons d'avoine
+potée:Plat de viande et de légumes bouillis
+praline:Amande enrobée de sucre
+quatre-quarts:Gâteau aux quatre ingrédients en parts égales
+raifort:Racine très piquante
+rillettes:Viande cuite dans sa graisse
+rissole:Petit chausson frit
+romarin:Herbe aromatique
+rutabaga:Gros navet
+salsifis:Racine longue comestible
+samoussa:Beignet triangulaire farci
+sarrasin:Céréale noire des galettes
+sauge:Herbe aromatique
+scone:Petit pain anglais
+soufflé:Plat léger qui gonfle à la cuisson
+sushi:Bouchée de riz japonaise
+tapenade:Purée d'olives
+tartiflette:Gratin savoyard au fromage
+tempura:Beignet japonais
+terrine:Pâté cuit dans un plat
+topinambour:Tubercule au goût d'artichaut
+tourte:Tarte recouverte de pâte
+truffe:Champignon souterrain précieux
+velouté:Soupe onctueuse
+vermicelle:Pâte très fine
+volaille:Oiseau de basse-cour
+wasabi:Condiment japonais très piquant
+mafé:Ragoût ouest-africain à la sauce d'arachide
+yassa:Plat sénégalais au citron et aux oignons
